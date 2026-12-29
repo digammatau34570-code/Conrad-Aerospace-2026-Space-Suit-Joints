@@ -1,0 +1,85 @@
+ 
+CFD_Export Log File
+ Version: 27.0.69
+ Job Name = Impact_2ms
+ Opening Control file Impact_2ms.ctl
+ Header Line = CFdesignTK Control file rev 07 CFdesign Ver 27.0.69
+ CFD Geom Data:
+ 5678 Nodes,  0 Solid Nodes
+ 17674 Elements, 0 Solid Elements
+ 0 Boundary Element Faces
+ CFDModel Bounding Box:
+ X: 0.635 --> 6.985
+ Y: 0.635 --> 6.985
+ Z: 0 --> 6.98225
+ 
+ CFD Res file name = Impact_2ms.res.s200
+ 
+ CFD Res file summary:
+ 5678 Nodes,  17674 Elements
+ 200 Iterations
+ 0 Time Steps
+ 0 sec = Current Time
+ Max pressure = 3.8101e+10
+ Max temperature = 273.15
+ Res File with extension s200 read with 47 variables for 5678 nodes
+ Res File variables read:
+ Vx-Velocity; Velocity
+ Vy-Velocity
+ Vz-Velocity
+ Relative Pressure
+ Static Temperature
+ Turbulent Kinetic Energy
+ Turbulent Energy Dissipation
+ Fluid Density
+ Fluid Viscosity
+ Fluid Conductivity
+ Fluid Specific Heat
+ Effective Viscosity
+ Effective Conductivity
+ Scalar Variable
+ Total Temperature
+ kDRhoDP
+ kEnth
+ Absolute Total Pressure
+ kElecPot
+ kECurX
+ kECurY
+ kECurZ
+ VOF
+ Strain Rate
+ kLiqFrac
+ kRhoLiq
+ kRhoMix
+ kRhoVap
+ kHumid
+ kSteam
+ kVelPot
+ kKSubU
+ kKSubV
+ kKSubW
+ TAU-XY; Shear Stress
+ dTemp/dY
+ kWDiag
+ Vorticity in X; Vorticity
+ dTemp/dZ
+ Stream Function
+ Wall Heat Flux
+ Absolute Static Pressure
+ TAU-YZ
+ TAU-ZX
+ Vorticity in Y
+ Mach Number
+ kVolum
+ 
+ 
+FieldView File Export
+ 
+ FieldView file output started
+ 
+ FieldView results file output written to file: C:/Users/Shawn/Projects/Conrad-Aerospace-2026-Space-Suit-Joints/Conrad Challenge Shoulder Joint CFD Results/Conrad Challenge Shoulder Joint/Design 1/Impact_2ms/job\Impact_2ms_s200.fld
+    Completed output to FieldView
+ 
+FieldView File Export Completed
+ 
+Finished Export Processing

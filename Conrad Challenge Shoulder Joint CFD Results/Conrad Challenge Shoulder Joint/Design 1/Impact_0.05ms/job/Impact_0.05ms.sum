@@ -2,39 +2,39 @@
 
  CFD 2027 () [69]
 
- Job Name = Scenario 1   Date created: Tue Dec 29 11:23:41 2026
+ Job Name = Impact_0.05ms   Date created: Tue Dec 29 12:24:02 2026
 
 
  *** Analysis Information 
  Steady State is ON
 Laminar Incompressible Flow is ON 12 
 
- *** Field Variable Results Summary For Iteration 200
+ *** Field Variable Results Summary For Iteration 181
 
 
   Var      Mean          at      Max          at      Min
- Vx Vel  +2.14859e-01   3724 +7.23667e+00   3726 -6.69144e+00 cm/s
- Vy Vel  +8.23390e-04   1362 +1.34178e+00   5258 -1.18685e+00 cm/s
- Vz Vel  +2.03125e-03   4720 +2.63268e+00   5258 -3.34733e+00 cm/s
- Press  -2.86919e+04     87 +3.18774e+07     49 -8.90296e+07 dyne/cm^2
- Temp  +0.00000e+00    745 +0.00000e+00    156 +0.00000e+00 C
+ Vx Vel  +2.18492e-01   3862 +6.44553e+00   4006 -4.99916e+00 cm/s
+ Vy Vel  +2.64418e-04   1358 +8.85659e-01   5258 -1.28332e+00 cm/s
+ Vz Vel  +1.63926e-03   2235 +2.95586e+00   5258 -3.49646e+00 cm/s
+ Press  -1.01557e+04     85 +5.83679e+07     52 -4.78296e+07 dyne/cm^2
+ Temp  +0.00000e+00    149 +0.00000e+00   1690 +0.00000e+00 C
  TurbK  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 cm^2/s^2
  TurbD  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 cm^2/s^3
- Scal1  +0.00000e+00    745 +0.00000e+00    156 +0.00000e+00  
- PTotl  -2.86903e+04     87 +3.18774e+07     49 -8.90296e+07 dyne/cm^2
- EVisc  +0.00000e+00    745 +0.00000e+00    156 +0.00000e+00 g/cm-s
- ECond  +0.00000e+00    745 +0.00000e+00    156 +0.00000e+00 W/cm-K
- Dens  +1.50000e+00    745 +1.50000e+00    156 +1.50000e+00 g/cm^3
- Visc  +1.03108e+02   3715 +3.12872e+03    156 +1.50000e+01 g/cm-s
- Cond  +2.56300e-04    745 +2.56300e-04    156 +2.56300e-04 W/cm-K
- SpecH  +1.00400e+00    745 +1.00400e+00    156 +1.00400e+00 J/g-K
- Emiss  +1.00000e+00    745 +1.00000e+00    156 +1.00000e+00  
+ Scal1  +0.00000e+00    149 +0.00000e+00   1690 +0.00000e+00  
+ PTotl  -1.01541e+04     85 +5.83679e+07     52 -4.78296e+07 dyne/cm^2
+ EVisc  +0.00000e+00    149 +0.00000e+00   1690 +0.00000e+00 g/cm-s
+ ECond  +0.00000e+00    149 +0.00000e+00   1690 +0.00000e+00 W/cm-K
+ Dens  +1.50000e+00    149 +1.50000e+00   1690 +1.50000e+00 g/cm^3
+ Visc  +9.39654e+01     52 +2.19460e+03   1690 +1.50000e+01 g/cm-s
+ Cond  +2.56300e-04    149 +2.56300e-04   1690 +2.56300e-04 W/cm-K
+ SpecH  +1.00400e+00    149 +1.00400e+00   1690 +1.00400e+00 J/g-K
+ Emiss  +1.00000e+00    149 +1.00000e+00   1690 +1.00000e+00  
  Transmiss  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00  
- WRough  +0.00000e+00    745 +0.00000e+00    156 +0.00000e+00 cm
+ WRough  +0.00000e+00    149 +0.00000e+00   1690 +0.00000e+00 cm
  SeeBeck  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 V/K
  SHGC  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 
  Ufactor  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 
- GenT  +3.38179e+01   1228 +2.00704e+03   2811 +6.04158e-03 1/s
+ GenT  +2.94305e+01     52 +1.18673e+03   1380 +3.42246e-03 1/s
 
 
 *** Openings ***
@@ -43,43 +43,43 @@ Laminar Incompressible Flow is ON 12
           *** Statistics for Velocity Magnitude ***
 
   Value Range [cm/s]             Percent Volume
-  0.000000 - 0.361867        36.228545
-  0.361867 - 0.723733        17.398003
-  0.723733 - 1.085600        18.254700
-  1.085600 - 1.447467        13.370941
-  1.447467 - 1.809333        3.686691
-  1.809333 - 2.171200        2.630502
-  2.171200 - 2.533067        1.292903
-  2.533067 - 2.894933        0.822169
-  2.894933 - 3.256800        0.707500
-  3.256800 - 3.618667        0.062075
-  3.618667 - 3.980533        0.120321
-  3.980533 - 4.342400        0.004400
-  4.342400 - 4.704267        0.089243
-  4.704267 - 5.066133        5.286510
-  5.066133 - 5.428000        0.002872
-  5.428000 - 5.789867        0.010625
-  5.789867 - 6.151733        0.018370
-  6.151733 - 6.513600        0.001146
-  6.513600 - 6.875467        0.011488
-  6.875467 - 7.237333        0.000995
-Mean Value = 0.689951 , Standard Deviation = 1.321398 
+  0.000000 - 0.322548        33.700684
+  0.322548 - 0.645096        15.183272
+  0.645096 - 0.967644        15.828289
+  0.967644 - 1.290192        15.015980
+  1.290192 - 1.612740        7.372176
+  1.612740 - 1.935288        3.214744
+  1.935288 - 2.257836        1.541580
+  2.257836 - 2.580384        1.172961
+  2.580384 - 2.902932        0.856536
+  2.902932 - 3.225480        0.416711
+  3.225480 - 3.548028        0.164345
+  3.548028 - 3.870576        0.047875
+  3.870576 - 4.193123        0.054613
+  4.193123 - 4.515671        0.095516
+  4.515671 - 4.838219        0.011428
+  4.838219 - 5.160767        5.286481
+  5.160767 - 5.483315        0.036454
+  5.483315 - 5.805863        0.000000
+  5.805863 - 6.128411        0.000000
+  6.128411 - 6.450959        0.000354
+Mean Value = 0.676951 , Standard Deviation = 1.303941 
 
 
 *** Sum of Fluid Forces on Walls ***
-   ShearX, PressX =   8.5742e+05    4.8706e+07   dynes
-   ShearY, PressY =        22741        -99570   dynes
-   ShearZ, PressZ =       -25659         22815   dynes
+   ShearX, PressX =    8.448e+05    3.1718e+07   dynes
+   ShearY, PressY =      -1982.7         78485   dynes
+   ShearZ, PressZ =   1.0569e+05         67651   dynes
 
 *** Analysis Statistics: 
 
  Input:                1 seconds 
- Analysis:            53 seconds 
- Output:               0 seconds 
- Total:               54 seconds 
+ Analysis:            63 seconds 
+ Output:               1 seconds 
+ Total:               65 seconds 
 
- Headnode process dynamic memory 14 Mbytes
- Computenode process 0 dynamic memory 4 Mbytes
+ Headnode process dynamic memory 12 Mbytes
+ Computenode process 0 dynamic memory 3 Mbytes
  Computenode process 1 dynamic memory 3 Mbytes
  Computenode process 2 dynamic memory 3 Mbytes
  Computenode process 3 dynamic memory 3 Mbytes

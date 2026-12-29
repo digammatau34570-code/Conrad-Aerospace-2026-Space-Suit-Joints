@@ -1,5 +1,5 @@
 <cfd_design_studies user_name="Shawn" version="27.0.69">
- <design_study folder="C:/Users/Shawn/Downloads/Conrad Challenge Should Joint CFD Results/Conrad Challenge Shoulder Joint" instance_id="id_not_defined" name="Conrad Challenge Shoulder Joint" study_id="b0b0324d-ccf9-43b6-95ab-0484836db6d1">
+ <design_study folder="C:/Users/Shawn/Projects/Conrad-Aerospace-2026-Space-Suit-Joints/Conrad Challenge Shoulder Joint CFD Results/Conrad Challenge Shoulder Joint" instance_id="id_not_defined" name="Conrad Challenge Shoulder Joint" study_id="b0b0324d-ccf9-43b6-95ab-0484836db6d1">
   <design launcher_type="CP_ASM_PARASOLID" lock_status="false" model_id="Shoulder Joint Fluid Container.cfdsmt" name="Design 1">
    <analysis name="Impact_0.05ms"/>
    <analysis name="Impact_2ms"/>
