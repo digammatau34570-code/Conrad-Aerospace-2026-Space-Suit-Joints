@@ -1,0 +1,7 @@
+<cfd_design_studies user_name="Shawn" version="27.0.69">
+ <design_study folder="C:/Users/Shawn/Downloads/Conrad Challenge Should Joint CFD Results/Conrad Challenge Shoulder Joint_support_1" instance_id="id_not_defined" name="Conrad Challenge Shoulder Joint_support_1" study_id="1bb1de2a-9826-4261-87f9-68660891a8a7">
+  <design launcher_type="CP_ASM_PARASOLID" lock_status="false" model_id="Shoulder Joint Fluid Container.cfdsmt" name="Design 1">
+   <analysis name="Scenario 1"/>
+  </design>
+ </design_study>
+</cfd_design_studies>

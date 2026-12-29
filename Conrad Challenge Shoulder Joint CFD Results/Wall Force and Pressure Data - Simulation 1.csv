@@ -1,0 +1,45 @@
+Scenario 1
+
+BOUNDARY ID, 5
+----------------
+ Area, 58.755, cm^2
+ Avg. Pressure, -2.05849e-05, MPa
+ sum FX, -0.00474851, Newton
+ sum FY, -0.0747925, Newton
+ sum FZ, -0.0822242, Newton
+ Center of Force about X-Axis (Y-Z), 5.81368, 3.53741, cm
+ Center of Force about Y-Axis (X-Z), 3.55305, 4.11937, cm
+ Center of Force about Z-Axis (X-Y), 3.63916, 3.78832, cm
+
+BOUNDARY ID, 4
+----------------
+ Area, 35.1551, cm^2
+ Avg. Pressure, 0.0715196, MPa
+ sum FX, 251.428, Newton
+ sum FY, -0.19251, Newton
+ sum FZ, 1.71642, Newton
+ Center of Force about X-Axis (Y-Z), 2.45669, 0.294019, cm
+ Center of Force about Y-Axis (X-Z), 6.985, -0.0834992, cm
+ Center of Force about Z-Axis (X-Y), 6.985, 4.03177, cm
+
+BOUNDARY ID, 2
+----------------
+ Area, 40.3225, cm^2
+ Avg. Pressure, -8.03191e-05, MPa
+ sum FX, -0.40927, Newton
+ sum FY, 0.00063661, Newton
+ sum FZ, 0.323867, Newton
+ Center of Force about X-Axis (Y-Z), 4.65625, 0, cm
+ Center of Force about Y-Axis (X-Z), 13.4621, 0, cm
+ Center of Force about Z-Axis (X-Y), -167.036, 27.9201, cm
+
+
+Summary
+-------------------
+Total area, 134.233, cm^2
+TOTAL FX, 251.014, Newton
+TOTAL FY, -0.266666, Newton
+TOTAL FZ, 1.95806, Newton
+Center of Force about X-Axis (Y-Z), 2.45304, 0.294437, cm
+Center of Force about Y-Axis (X-Z), 6.00697, 1.09509, cm
+Center of Force about Z-Axis (X-Y), -21.6579, 7.99316, cm

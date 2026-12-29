@@ -1,0 +1,122 @@
+Model successfully read and processed
+Meshing constraints read successfully.
+(0) Surface Meshing started
+(1) Small Feature Detection started
+(1) 25% completed
+(1) 50% completed
+(1) 75% completed
+(2) Detect Close Edges started
+(2) 25% completed
+(2) 50% completed
+(2) 75% completed
+(2) 100% completed
+(2) Detect Close Edges finished: CPU time: 0.03125 s, clock time: 0.042 s
+(1) 100% completed
+(1) Small Feature Detection finished: CPU time: 0.03125 s, clock time: 0.044 s
+(1) Edge Meshing started
+(1) Edge Meshing finished: CPU time: 0 s, clock time: 0.001 s
+(1) Structured Meshing 2D started
+Number of 3D Boundary Layers identified: 6
+(1) Structured Meshing 2D finished: CPU time: 0 s, clock time: 0 s
+(1) Face Meshing started
+(1) Face Meshing 1/7
+tag = 1, type = Plane -> CFdesign ID = 1
+(1) Face Meshing 2/7
+tag = 2, type = Plane -> CFdesign ID = 2
+(1) Face Meshing 3/7
+tag = 3, type = Plane -> CFdesign ID = 3
+(1) Face Meshing 4/7
+tag = 4, type = Plane -> CFdesign ID = 4
+(1) Face Meshing 5/7
+tag = 5, type = Unknown Geometry -> CFdesign ID = 5
+(1) Face Meshing 6/7
+tag = 6, type = Plane -> CFdesign ID = 6
+(1) Face Meshing 7/7
+tag = 7, type = Plane -> CFdesign ID = 7
+(1) Face Meshing finished: CPU time: 0.109375 s, clock time: 0.094 s
+(1) Surface Mesh Improver started
+(2) Surface Mesh Improvement started
+(2) 25% completed
+(2) Surface Mesh Improvement finished: CPU time: 0 s, clock time: 0.003 s
+(2) Surface Smoothing started
+(2) 25% completed
+(2) 50% completed
+(2) 75% completed
+(2) Surface Smoothing finished: CPU time: 0.015625 s, clock time: 0.014 s
+(2) Fix Surface Intersections started
+(2) Fix Surface Intersections finished: CPU time: 0.015625 s, clock time: 0.017 s
+(1) Surface Mesh Improver finished: CPU time: 0.03125 s, clock time: 0.035 s
+(0) Surface Meshing finished: CPU time: 0.171875 s, clock time: 0.177 s
+  Nodal Aspect Ratio Summary
+Surface 1: 2.29105
+Surface 2: 2.5483
+Surface 3: 8.24803
+Surface 4: 2.47631
+Surface 5: 8.7342
+Surface 6: 2.88541
+Surface 7: 8.7342
+Maximum nodal aspect ratio: 8.7342
+(0) Volume Meshing started
+(1) Structured Meshing 3D started
+Number of 3D Boundary Layers identified: 6
+Number of BL regions estimated = 5742
+Boundary Layer meshing
+Finding growth curves...
+Checking boundary growth curves...
+Checking intersecting layers...
+Edge triangulation
+Face triangulation
+(2) Adapting Mesh started
+Iteration 1: Normalized edge length range: 1.87377 .. 0.65867
+Final normalized edge length range: 1.43433 .. 0.496323
+(2) Adapting Mesh finished: CPU time: 0 s, clock time: 0.003 s
+(2) Fix Surface Intersections started
+(2) Fix Surface Intersections finished: CPU time: 0.015625 s, clock time: 0.017 s
+Region triangulation
+Number of BL regions created = 5742
+(1) Structured Meshing 3D finished: CPU time: 0.15625 s, clock time: 0.16 s
+(1) Creating volume mesh started
+(1) Creating volume mesh finished: CPU time: 0.21875 s, clock time: 0.22 s
+(1) Adapting Mesh started
+Iteration 1: Normalized edge length range: 3.42779 .. 0.383675
+Iteration 2: Normalized edge length range: 2.51506 .. 0.383675
+Iteration 3: Normalized edge length range: 1.88625 .. 0.383675
+Final normalized edge length range: 1.44962 .. 0.345505
+(1) Adapting Mesh finished: CPU time: 0.109375 s, clock time: 0.109 s
+(1) Volume Mesh Improver started
+(2) Volume Optimization started
+(2) Volume Optimization finished: CPU time: 0.03125 s, clock time: 0.022 s
+(2) Volume Smoothing started
+(2) 25% completed
+(2) Volume Smoothing finished: CPU time: 0.015625 s, clock time: 0.022 s
+(1) Volume Mesh Improver finished: CPU time: 0.046875 s, clock time: 0.05 s
+(0) Volume Meshing finished: CPU time: 0.53125 s, clock time: 0.54 s
+Volume meshing peak memory usage is 75.3705 MBytes.
+Mesh Statistics
+Node count: 5678
+Element count: 17674
+Minimum element volume: 4.21213e-06
+Maximum element volume: 0.80824
+Total model volume: 223.187
+  Nodal Aspect Ratio Summary
+Surface 1: 167.663
+Surface 2: 126.032
+Surface 3: 81.4154
+Surface 4: 182.834
+Surface 5: 192.812
+Surface 6: 187.218
+Surface 7: 71.243
+Maximum nodal aspect ratio: 192.812
+Meshing concluded.
+setUpwardAdjacencies = 0.01 sec
+interpolateExtrudedFaces = 0.00 sec
+interpolatePeriodicFaces = 0.00 sec
+addPeripheralFaces = 0.00 sec
+replicateMovingRegions = 0.00 sec
+splitFluidSolidInterfaces = 0.00 sec
+removeUnreferencedVertices = 0.00 sec
+Time to write model = 0.00 sec
+Time to write mesh = 0.02 sec
+Time to write GBI = 0.09 sec
+Time to free model entity memory = 0.00 sec
+Time to delete database = 0.01 sec

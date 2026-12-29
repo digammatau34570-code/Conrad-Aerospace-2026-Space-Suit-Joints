@@ -1,0 +1,199 @@
+23200 0 2 2           
+6 SimASM 20 ASM 232.0.0.65535 NT 24 Tue Dec 29 10:59:32 2026 
+10 9.999999999999999547e-07 1.000000000000000036e-10 
+asmheader $-1 -1 @13 232.0.0.65535 #
+body $2 -1 $-1 $3 $-1 $-1 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $4 $-1 $1 copy keep_all ignore copy @11 SimCompName @37 Shoulder Joint Fluid Container.cfdsmt #
+lump $5 -1 $-1 $-1 $6 $1 #
+DXID-attrib $-1 -1 $7 $2 $1 @19 ATF Occurrence Path @42 <N/A>_@OPS@_<N/A>_@OPS@_Part1_@OPS@_Part 2 #
+cell_ptr-ct-attrib $-1 -1 $-1 $-1 $3 $8 $-1 auto #
+shell $-1 -1 $-1 $-1 $-1 $9 $-1 $3 #
+rgb_color-st-attrib $-1 -1 $10 $4 $1 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cell3d-cell $11 -1 $-1 $3 $-1 1 $12 #
+face $13 -1 $-1 $14 $15 $6 $-1 $16 forward single #
+DXID-attrib $-1 -1 $-1 $7 $1 @7 PS-Body @1 3 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $8 lose lose ignore lose @6 GS_tag 1 #
+cshell $-1 -1 $-1 $17 $8 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $18 $-1 $9 lose lose ignore lose @6 GS_tag 7 #
+face $19 -1 $-1 $20 $21 $6 $-1 $22 forward single #
+loop $23 -1 $-1 $-1 $24 $9 #
+plane-surface $-1 -1 $-1 3.810000000000000053 3.810000000000000053 1.270000000000000018 0 0 1 1 0 0 forward_v I I I I #
+cface $-1 -1 $25 $12 $14 0 #
+cface_ptr-ct-attrib $-1 -1 $26 $13 $9 $-1 $27 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $28 $-1 $14 lose lose ignore lose @6 GS_tag 1 #
+face $29 -1 $-1 $30 $31 $6 $-1 $32 reversed single #
+loop $33 -1 $-1 $-1 $34 $14 #
+plane-surface $-1 -1 $-1 3.810000000000000053 0.6350000000000000089 1.270000000000000018 0 -1 0 0 0 -1 forward_v I I I I #
+DXID-attrib $-1 -1 $-1 $-1 $15 @7 PS-Loop @1 6 #
+coedge $-1 -1 $-1 $35 $36 $37 $38 reversed $15 0 $-1 #
+cface $-1 -1 $39 $12 $40 0 #
+rgb_color-st-attrib $-1 -1 $41 $18 $9 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cface $-1 -1 $-1 $12 $9 0 #
+cface_ptr-ct-attrib $-1 -1 $42 $19 $14 $-1 $17 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $43 $-1 $20 lose lose ignore lose @6 GS_tag 4 #
+face $44 -1 $-1 $45 $46 $6 $-1 $47 reversed single #
+loop $48 -1 $-1 $-1 $49 $20 #
+plane-surface $-1 -1 $-1 6.984999999999999432 3.810000000000000053 1.270000000000000018 -1 0 0 0 -0 1 forward_v I I I I #
+DXID-attrib $-1 -1 $-1 $-1 $21 @7 PS-Loop @3 127 #
+coedge $-1 -1 $-1 $50 $51 $52 $53 reversed $21 0 $-1 #
+coedge $-1 -1 $-1 $54 $24 $55 $56 forward $15 0 $-1 #
+coedge $-1 -1 $-1 $24 $54 $57 $58 forward $15 0 $-1 #
+coedge $-1 -1 $-1 $59 $60 $24 $38 forward $61 0 $-1 #
+edge $62 -1 $-1 $63 0 $64 1 $24 $65 forward @7 unknown #
+cface $-1 -1 $66 $12 $30 0 #
+face $67 -1 $-1 $68 $69 $6 $-1 $70 reversed single #
+DXID-attrib $-1 -1 $-1 $26 $9 @7 PS-Face @1 1 #
+rgb_color-st-attrib $-1 -1 $71 $28 $14 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cface_ptr-ct-attrib $-1 -1 $72 $29 $20 $-1 $66 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $73 $-1 $30 lose lose ignore lose @6 GS_tag 3 #
+face $74 -1 $-1 $40 $61 $6 $-1 $75 forward single #
+loop $76 -1 $-1 $-1 $77 $30 #
+plane-surface $-1 -1 $-1 3.810000000000000053 6.984999999999999432 1.270000000000000018 0 -1 0 0 0 -1 forward_v I I I I #
+DXID-attrib $-1 -1 $-1 $-1 $31 @7 PS-Loop @3 125 #
+coedge $-1 -1 $-1 $78 $79 $80 $81 forward $31 0 $-1 #
+coedge $-1 -1 $-1 $82 $34 $79 $83 reversed $21 0 $-1 #
+coedge $-1 -1 $-1 $34 $82 $84 $85 forward $21 0 $-1 #
+coedge $-1 -1 $-1 $86 $80 $34 $53 forward $69 0 $-1 #
+edge $87 -1 $-1 $88 0 $89 1 $34 $90 forward @7 unknown #
+coedge $-1 -1 $-1 $36 $35 $91 $92 forward $15 0 $-1 #
+coedge $-1 -1 $-1 $93 $94 $35 $56 reversed $95 0 $-1 #
+edge $96 -1 $-1 $63 -1.748382715945128386e-17 $97 1 $35 $98 forward @7 unknown #
+coedge $-1 -1 $-1 $99 $100 $36 $58 reversed $46 0 $-1 #
+edge $101 -1 $-1 $102 0 $64 1 $36 $103 forward @7 unknown #
+coedge $-1 -1 $-1 $104 $37 $100 $105 forward $61 0 $-1 #
+coedge $-1 -1 $-1 $37 $84 $93 $106 forward $61 0 $-1 #
+loop $107 -1 $-1 $-1 $104 $45 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $108 $-1 $38 lose lose ignore lose @6 GS_tag 15 #
+vertex $109 -1 $-1 $38 0 $110 #
+vertex $111 -1 $-1 $38 1 $112 #
+straight-curve $-1 -1 $-1 0.6350000000000000089 6.932808188184178988 1.270000000000000018 0 0.0521918118158204436 0 F 0 F 1 #
+cface $-1 -1 $113 $12 $20 0 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $114 $-1 $40 lose lose ignore lose @6 GS_tag 2 #
+face $115 -1 $-1 $-1 $95 $6 $-1 $116 forward single #
+loop $117 -1 $-1 $-1 $52 $40 #
+plane-surface $-1 -1 $-1 3.810000000000000053 3.810000000000000053 0 0 0 1 1 0 0 forward_v I I I I #
+DXID-attrib $-1 -1 $-1 $42 $14 @7 PS-Face @3 128 #
+rgb_color-st-attrib $-1 -1 $118 $43 $20 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cface_ptr-ct-attrib $-1 -1 $119 $44 $30 $-1 $39 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $120 $-1 $45 lose lose ignore lose @6 GS_tag 6 #
+plane-surface $-1 -1 $-1 0.6350000000000000089 3.810000000000000053 1.270000000000000018 -1 0 0 0 -0 1 forward_v I I I I #
+DXID-attrib $-1 -1 $-1 $-1 $46 @7 PS-Loop @3 123 #
+coedge $-1 -1 $-1 $100 $99 $121 $122 forward $46 0 $-1 #
+coedge $-1 -1 $-1 $91 $49 $99 $123 reversed $31 0 $-1 #
+coedge $-1 -1 $-1 $49 $124 $50 $83 forward $31 0 $-1 #
+coedge $-1 -1 $-1 $52 $121 $49 $81 reversed $69 0 $-1 #
+edge $125 -1 $-1 $88 -1.748382715945128386e-17 $126 1 $49 $127 forward @7 unknown #
+coedge $-1 -1 $-1 $51 $50 $128 $129 reversed $21 0 $-1 #
+edge $130 -1 $-1 $131 0 $88 1 $50 $132 forward @7 unknown #
+coedge $-1 -1 $-1 $60 $104 $51 $85 reversed $61 0 $-1 #
+edge $133 -1 $-1 $134 0 $89 1 $51 $135 forward @7 unknown #
+coedge $-1 -1 $-1 $121 $52 $104 $136 forward $69 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $137 $-1 $53 lose lose ignore lose @6 GS_tag 1 #
+vertex $138 -1 $-1 $53 0 $139 #
+vertex $140 -1 $-1 $53 1 $141 #
+straight-curve $-1 -1 $-1 6.984999999999999432 0.6350000000000000089 0 -6.349999999999999645 0 0 F 0 F 1 #
+coedge $-1 -1 $-1 $124 $78 $54 $92 reversed $31 0 $-1 #
+edge $142 -1 $-1 $97 0 $102 1 $54 $143 forward @7 unknown #
+coedge $-1 -1 $-1 $128 $55 $60 $106 reversed $95 0 $-1 #
+coedge $-1 -1 $-1 $55 $128 $124 $144 reversed $95 0 $-1 #
+loop $145 -1 $-1 $-1 $93 $68 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $146 $-1 $56 lose lose ignore lose @6 GS_tag 14 #
+vertex $147 -1 $-1 $56 1 $148 #
+straight-curve $-1 -1 $-1 0.6350000000000001199 6.932808188184178988 1.270000000000000018 6.349999999999999645 0 0 F -1.748382715945128386e-17 F 1 #
+coedge $-1 -1 $-1 $77 $57 $78 $123 forward $46 0 $-1 #
+coedge $-1 -1 $-1 $57 $77 $59 $105 reversed $46 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $149 $-1 $58 lose lose ignore lose @6 GS_tag 9 #
+vertex $150 -1 $-1 $92 1 $151 #
+straight-curve $-1 -1 $-1 6.984999999999999432 6.984999999999999432 1.270000000000000018 -6.349999999999999645 0 0 F 0 F 1 #
+coedge $-1 -1 $-1 $84 $59 $86 $136 reversed $61 0 $-1 #
+edge $152 -1 $-1 $64 0 $153 1 $100 $154 forward @7 unknown #
+edge $155 -1 $-1 $134 0.02899070031072930459 $63 1.444371843314367965 $60 $156 forward @7 unknown #
+DXID-attrib $-1 -1 $-1 $-1 $61 @7 PS-Loop @3 121 #
+DXID-attrib $-1 -1 $-1 $62 $38 @7 PS-Edge @2 22 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $63 lose lose ignore lose @6 GS_tag 10 #
+point $-1 -1 $-1 0.6350000000000000089 6.932808188184178988 1.270000000000000018 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $64 lose lose ignore lose @6 GS_tag 7 #
+point $-1 -1 $-1 0.6350000000000000089 6.984999999999999432 1.270000000000000018 #
+cface $-1 -1 $157 $12 $68 0 #
+cface_ptr-ct-attrib $-1 -1 $158 $67 $40 $-1 $25 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $159 $-1 $68 lose lose ignore lose @6 GS_tag 5 #
+cone-surface $-1 -1 $-1 3.810000000000000053 0.4454401353396364449 0.4454401353396335028 1 0 0 0 0 -6.53955986466036876 1 I I 0 1 6.53955986466036876 forward I I I I #
+DXID-attrib $-1 -1 $-1 $-1 $69 @7 PS-Loop @2 75 #
+DXID-attrib $-1 -1 $-1 $72 $20 @7 PS-Face @3 126 #
+rgb_color-st-attrib $-1 -1 $160 $73 $30 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cface_ptr-ct-attrib $-1 -1 $161 $74 $45 $-1 $157 #
+coedge $-1 -1 $-1 $80 $86 $77 $122 reversed $69 0 $-1 #
+edge $162 -1 $-1 $126 0 $153 1 $77 $163 forward @7 unknown #
+edge $164 -1 $-1 $102 0 $126 1 $78 $165 forward @7 unknown #
+coedge $-1 -1 $-1 $79 $91 $94 $144 forward $31 0 $-1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $166 $-1 $81 lose lose ignore lose @6 GS_tag 7 #
+vertex $167 -1 $-1 $81 1 $168 #
+straight-curve $-1 -1 $-1 6.984999999999999432 0.6350000000000001199 0 0 6.349999999999999645 0 F -1.748382715945128386e-17 F 1 #
+coedge $-1 -1 $-1 $94 $93 $82 $129 forward $95 0 $-1 #
+edge $169 -1 $-1 $134 -1.748382715945128386e-17 $131 1 $82 $170 forward @7 unknown #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $171 $-1 $83 lose lose ignore lose @6 GS_tag 2 #
+vertex $172 -1 $-1 $83 0 $173 #
+straight-curve $-1 -1 $-1 6.984999999999999432 0.6350000000000000089 6.982252070923119724 0 0 -6.982252070923119724 F 0 F 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $174 $-1 $85 lose lose ignore lose @6 GS_tag 4 #
+vertex $175 -1 $-1 $129 0 $176 #
+straight-curve $-1 -1 $-1 0.6350000000000000089 0.6350000000000000089 6.982252070923119724 0 0 -6.982252070923119724 F 0 F 1 #
+edge $177 -1 $-1 $89 -1.748382715945128386e-17 $153 1 $104 $178 forward @7 unknown #
+DXID-attrib $-1 -1 $-1 $87 $53 @7 PS-Edge @2 88 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $88 lose lose ignore lose @6 GS_tag 1 #
+point $-1 -1 $-1 6.984999999999999432 0.6350000000000000089 0 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $89 lose lose ignore lose @6 GS_tag 2 #
+point $-1 -1 $-1 0.6350000000000000089 0.6350000000000000089 0 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $179 $-1 $92 lose lose ignore lose @6 GS_tag 11 #
+straight-curve $-1 -1 $-1 6.984999999999999432 6.932808188184178988 1.270000000000000018 0 0.0521918118158204436 0 F 0 F 1 #
+edge $180 -1 $-1 $97 -1.444371843314367965 $131 -0.02899070031072930459 $124 $181 reversed @7 unknown #
+DXID-attrib $-1 -1 $-1 $-1 $95 @7 PS-Loop @3 267 #
+DXID-attrib $-1 -1 $-1 $96 $56 @7 PS-Edge @3 213 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $97 lose lose ignore lose @6 GS_tag 9 #
+point $-1 -1 $-1 6.984999999999999432 6.932808188184178988 1.270000000000000018 #
+DXID-attrib $-1 -1 $-1 $101 $58 @7 PS-Edge @2 17 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $102 lose lose ignore lose @6 GS_tag 8 #
+point $-1 -1 $-1 6.984999999999999432 6.984999999999999432 1.270000000000000018 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $182 $-1 $105 lose lose ignore lose @6 GS_tag 8 #
+vertex $183 -1 $-1 $122 1 $184 #
+straight-curve $-1 -1 $-1 0.6350000000000000089 6.984999999999999432 1.270000000000000018 0 0 -1.270000000000000018 F 0 F 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $185 $-1 $106 lose lose ignore lose @6 GS_tag 13 #
+ellipse-curve $-1 -1 $-1 0.6350000000000000089 0.4454401353396364449 0.4454401353396335028 -1 0 0 0 0 6.53955986466036876 1 F 0.02899070031072930459 F 1.444371843314367965 #
+cface $-1 -1 $27 $12 $45 0 #
+rgb_color-st-attrib $-1 -1 $186 $114 $40 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+cface_ptr-ct-attrib $-1 -1 $187 $115 $68 $-1 $113 #
+DXID-attrib $-1 -1 $-1 $119 $30 @7 PS-Face @3 124 #
+rgb_color-st-attrib $-1 -1 $188 $120 $45 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $189 $-1 $122 lose lose ignore lose @6 GS_tag 6 #
+straight-curve $-1 -1 $-1 6.984999999999999432 6.984999999999999432 0 -6.349999999999999645 0 0 F 0 F 1 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $190 $-1 $123 lose lose ignore lose @6 GS_tag 10 #
+straight-curve $-1 -1 $-1 6.984999999999999432 6.984999999999999432 1.270000000000000018 0 0 -1.270000000000000018 F 0 F 1 #
+DXID-attrib $-1 -1 $-1 $125 $81 @7 PS-Edge @2 84 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $126 lose lose ignore lose @6 GS_tag 6 #
+point $-1 -1 $-1 6.984999999999999432 6.984999999999999432 0 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $191 $-1 $129 lose lose ignore lose @6 GS_tag 3 #
+straight-curve $-1 -1 $-1 0.6350000000000001199 0.6350000000000000089 6.982252070923119724 6.349999999999999645 0 0 F -1.748382715945128386e-17 F 1 #
+DXID-attrib $-1 -1 $-1 $130 $83 @7 PS-Edge @3 120 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $131 lose lose ignore lose @6 GS_tag 3 #
+point $-1 -1 $-1 6.984999999999999432 0.6350000000000000089 6.982252070923119724 #
+DXID-attrib $-1 -1 $-1 $133 $85 @7 PS-Edge @3 117 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $134 lose lose ignore lose @6 GS_tag 4 #
+point $-1 -1 $-1 0.6350000000000000089 0.6350000000000000089 6.982252070923119724 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $192 $-1 $136 lose lose ignore lose @6 GS_tag 5 #
+straight-curve $-1 -1 $-1 0.6350000000000000089 0.6350000000000001199 0 0 6.349999999999999645 0 F -1.748382715945128386e-17 F 1 #
+DXID-attrib $-1 -1 $-1 $142 $92 @7 PS-Edge @2 12 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $193 $-1 $144 lose lose ignore lose @6 GS_tag 12 #
+ellipse-curve $-1 -1 $-1 6.984999999999999432 0.4454401353396364449 0.4454401353396335028 -1 0 0 0 0 6.53955986466036876 1 F 0.02899070031072930459 F 1.444371843314367965 #
+DXID-attrib $-1 -1 $-1 $152 $105 @7 PS-Edge @3 118 #
+integer_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $153 lose lose ignore lose @6 GS_tag 5 #
+point $-1 -1 $-1 0.6350000000000000089 6.984999999999999432 0 #
+DXID-attrib $-1 -1 $-1 $155 $106 @7 PS-Edge @3 231 #
+DXID-attrib $-1 -1 $-1 $158 $40 @7 PS-Face @2 68 #
+rgb_color-st-attrib $-1 -1 $194 $159 $68 0.6470588235294117974 0.6470588235294117974 0.6470588235294117974 1 #
+DXID-attrib $-1 -1 $-1 $161 $45 @7 PS-Face @3 122 #
+DXID-attrib $-1 -1 $-1 $162 $122 @7 PS-Edge @2 80 #
+DXID-attrib $-1 -1 $-1 $164 $123 @7 PS-Edge @3 119 #
+DXID-attrib $-1 -1 $-1 $169 $129 @7 PS-Edge @3 228 #
+DXID-attrib $-1 -1 $-1 $177 $136 @7 PS-Edge @2 76 #
+DXID-attrib $-1 -1 $-1 $180 $144 @7 PS-Edge @3 239 #
+DXID-attrib $-1 -1 $-1 $187 $68 @7 PS-Face @3 264 #
+End-of-ASM-data 

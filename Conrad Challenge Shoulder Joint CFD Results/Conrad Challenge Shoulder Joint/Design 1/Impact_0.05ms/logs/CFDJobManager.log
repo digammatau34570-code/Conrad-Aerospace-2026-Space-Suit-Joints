@@ -1,0 +1,2091 @@
+[Tue Dec 29 11:23:41 2026] Reading CPU information from SystemInfo.xml
+[Tue Dec 29 11:23:41 2026] Processors: 1, Cores per processor: 4
+[Tue Dec 29 11:23:41 2026] Requested cores: 0
+[Tue Dec 29 11:23:41 2026] Using 5 ranks
+[Tue Dec 29 11:23:41 2026] analysis path: C:\Users\Shawn\Downloads\Conrad Challenge Shoulder Joint\Design 1\Scenario 1
+[Tue Dec 29 11:23:41 2026] Listen on port 57902
+[Tue Dec 29 11:23:41 2026] Notification failed: Email file C:\ProgramData\Autodesk\CFD 2027\Analyze/job3/job/email.xml not found
+[Tue Dec 29 11:23:41 2026] Start processing tasks
+[Tue Dec 29 11:23:41 2026] Starting task: Start Messaging
+[Tue Dec 29 11:23:41 2026] Task finished in 0.00 sec
+[Tue Dec 29 11:23:41 2026] Starting task: Start Notifications
+[Tue Dec 29 11:23:41 2026] Task finished in 0.00 sec
+[Tue Dec 29 11:23:41 2026] Starting task: Run Job
+[Tue Dec 29 11:23:41 2026] startJob
+[Tue Dec 29 11:23:41 2026] Creating C:\ProgramData\Autodesk\CFD 2027\Analyze/job3/job.bat
+[Tue Dec 29 11:23:41 2026] Command: cmd.exe /c job.bat
+[Tue Dec 29 11:23:41 2026]  output:C:\ProgramData\Autodesk\CFD 2027\Analyze\job3>cd C:\Program Files\Autodesk\CFD 2027
+[Tue Dec 29 11:23:41 2026]  output:C:\Program Files\Autodesk\CFD 2027>"C:\Program Files\Autodesk\CFD 2027/mpiexec.exe" -n 5 "C:\Program Files\Autodesk\CFD 2027/CFDSolver.exe" "C:\Users\Shawn\Downloads\Conrad Challenge Shoulder Joint\D
+[Tue Dec 29 11:23:41 2026]  output:esign 1\Scenario 1/job/job.json" -jobId=3 -cloudJobId=  -gui  -useJobFile  -port=57902 -mpi  -license="3|0|1|2|13311|2027.0.0.F|0|0|N"
+[Tue Dec 29 11:23:41 2026]  output:Autodesk CFDSolver, version: 27.0.69
+[Tue Dec 29 11:23:41 2026]  output:Server = 127.0.0.1
+[Tue Dec 29 11:23:41 2026]  output:Program Dir = C:\Program Files\Autodesk\CFD 2027
+[Tue Dec 29 11:23:41 2026]  output:Analysis Path = C:/Users/Shawn/Downloads/Conrad Challenge Shoulder Joint/Design 1/Scenario 1/job
+[Tue Dec 29 11:23:41 2026]  output:Analysis Name = Scenario 1
+[Tue Dec 29 11:23:41 2026]  output:Headnode is:DESKTOP-74RPH43
+[Tue Dec 29 11:23:41 2026]  output:Number of ranks: 5
+[Tue Dec 29 11:23:41 2026]  output:Number of Nodes: 1
+[Tue Dec 29 11:23:41 2026]  output:Node Names:
+[Tue Dec 29 11:23:41 2026]  output:DESKTOP-74RPH43
+[Tue Dec 29 11:23:41 2026]  output:*** CFD Screen File Output ***
+[Tue Dec 29 11:23:41 2026]  output:CFD 2027 () [69]
+[Tue Dec 29 11:23:41 2026]  output:Job Name = Scenario 1   Date created: Tue Dec 29 11:23:41 2026
+[Tue Dec 29 11:23:42 2026] Processing results ready
+[Tue Dec 29 11:23:42 2026]  output:1 file(s) copied.
+[Tue Dec 29 11:23:42 2026]  output:Broadcast element topology
+[Tue Dec 29 11:23:42 2026]  output:Distributing element data
+[Tue Dec 29 11:23:42 2026]  output:Processor 0 element parsing boundaries 4426 4426
+[Tue Dec 29 11:23:42 2026]  output:Processor 1 element parsing boundaries 4426 4426
+[Tue Dec 29 11:23:42 2026]  output:Processor 2 element parsing boundaries 4411 4411
+[Tue Dec 29 11:23:42 2026]  output:Processor 3 element parsing boundaries 4411 4411
+[Tue Dec 29 11:23:42 2026]  output:Distributing nodes
+[Tue Dec 29 11:23:42 2026]  output:Processor 0 node parsing boundaries 1452 1659 1659 1659
+[Tue Dec 29 11:23:42 2026]  output:Processor 1 node parsing boundaries 1452 1507 1507 1507
+[Tue Dec 29 11:23:42 2026]  output:Processor 2 node parsing boundaries 1397 1604 1604 1604
+[Tue Dec 29 11:23:42 2026]  output:Processor 3 node parsing boundaries 1377 1499 1499 1499
+[Tue Dec 29 11:23:42 2026]  output:local to global mapping
+[Tue Dec 29 11:23:42 2026]  output:Distributing field arrays
+[Tue Dec 29 11:23:42 2026]  output:Field Vector updates
+[Tue Dec 29 11:23:42 2026]  output:Distributing wall elements
+[Tue Dec 29 11:23:42 2026]  output:Distributing wall node data
+[Tue Dec 29 11:23:42 2026]  output:Distributing transient field arrays
+[Tue Dec 29 11:23:42 2026]  output:Distributing element BC data
+[Tue Dec 29 11:23:42 2026]  output:NumCFMSurfs                               0>>>>>>>>>1>>>>
+[Tue Dec 29 11:23:42 2026]  output:>>>>>2>>>>>>>>>3>>>>>>>>>4>>>>>>>>>5>>>>>>>>>6>>>>>>>>>7>>>>>>>>>8>>>>>>>>>9>>>>>>>>>$ 0.000672 s
+[Tue Dec 29 11:23:42 2026]  output:1>>>>>>>>>2>>>>>>>>>3>>>>>>>>>4>>>>>>>>>5>>>>>>>>>6>>>>>>>>>7>>>>>>>>>8>>>>>>>>>9>>>>>>>>>$>>>>>>>>>11 0.004645 s
+[Tue Dec 29 11:23:42 2026]  output:Set up flow matrix
+[Tue Dec 29 11:23:42 2026]  output:Building fluid ghost node communications
+[Tue Dec 29 11:23:42 2026]  output:Building fluid wall ghost node communications
+[Tue Dec 29 11:23:42 2026]  output:Building fluid assembly communications
+[Tue Dec 29 11:23:42 2026]  output:Building off-processor buffers
+[Tue Dec 29 11:23:42 2026]  output:Building optimal comm partners
+[Tue Dec 29 11:23:42 2026]  output:Checking parallel mapping pointers...
+[Tue Dec 29 11:23:42 2026]  output:Slaves report no flow mapping errors
+[Tue Dec 29 11:23:42 2026]  output:Master reports no flow mapping errors
+[Tue Dec 29 11:23:42 2026]  output:Parallel Set Up required 0.095000 seconds - Total
+[Tue Dec 29 11:23:42 2026]  output:Distributing flow length data
+[Tue Dec 29 11:23:42 2026]  output:Setting affinity
+[Tue Dec 29 11:23:42 2026]  output:Setting affinity
+[Tue Dec 29 11:23:42 2026]  output:Timing Information -------------------------------------------------
+[Tue Dec 29 11:23:42 2026]  output:Multilevel: 		   0.009
+[Tue Dec 29 11:23:42 2026]  output:Coarsening: 		   0.004
+[Tue Dec 29 11:23:42 2026]  output:Matching: 			   0.002
+[Tue Dec 29 11:23:42 2026]  output:Contract: 			   0.002
+[Tue Dec 29 11:23:42 2026]  output:Initial Partition: 	   0.003
+[Tue Dec 29 11:23:42 2026]  output:Uncoarsening: 		   0.002
+[Tue Dec 29 11:23:42 2026]  output:Refinement: 			   0.001
+[Tue Dec 29 11:23:42 2026]  output:Projection: 			   0.001
+[Tue Dec 29 11:23:42 2026]  output:Splitting: 		   0.000
+[Tue Dec 29 11:23:42 2026]  output:********************************************************************
+[Tue Dec 29 11:23:42 2026]  output:Setting affinity
+[Tue Dec 29 11:23:42 2026]  output:Setting affinity
+[Tue Dec 29 11:23:42 2026]  output:Ave Values = 0.313491 0.000000 0.000000 0.000000 273.150000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:42 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:43 2026]  output:Ave Values = 0.230583 -0.000531 0.000259 -785.092032 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:43 2026]  output:Iter   Vx Vel     Vy Vel     Vz Vel     Press
+[Tue Dec 29 11:23:43 2026]  output:1 0.00e+00 0.00e+00 0.00e+00 2.56e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.051534e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 11 Residual = 6.030962e-02
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 12 Residual = 3.043152e-01
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:43 2026] Processing results ready
+[Tue Dec 29 11:23:43 2026]  output:Ave Values = 0.217766 -0.000133 0.000678 -1365.357591 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:43 2026]  output:2 3.76e+05 1.60e+04 6.92e+04 2.02e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.253311e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.030301e-02
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.912688e-01
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:43 2026] Processing results ready
+[Tue Dec 29 11:23:43 2026]  output:Ave Values = 0.213394 -0.000090 0.001100 -1717.615949 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:43 2026]  output:3 3.19e+05 1.81e+04 7.93e+04 1.18e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 1.296719e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.543209e-01
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 5.586233e-01
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:43 2026] Processing results ready
+[Tue Dec 29 11:23:43 2026]  output:Ave Values = 0.211100 -0.000107 0.001399 -2178.183414 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:43 2026]  output:4 2.61e+05 1.75e+04 6.76e+04 8.91e-01
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.919656e+00
+[Tue Dec 29 11:23:43 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:43 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 10 Residual = 6.619165e-02
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.394296e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:44 2026] Processing results ready
+[Tue Dec 29 11:23:44 2026]  output:Ave Values = 0.210242 -0.000147 0.001514 -7918.853397 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:44 2026]  output:5 2.18e+05 1.62e+04 5.16e+04 7.11e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 15 Residual = 1.396806e+00
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.015833e-02
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.031507e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:44 2026] Processing results ready
+[Tue Dec 29 11:23:44 2026]  output:Ave Values = 0.209628 -0.000004 0.001387 -11798.414546 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:44 2026]  output:6 1.76e+05 1.53e+04 3.94e+04 1.40e+00
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.092796e+00
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.044990e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 1.515281e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:44 2026] Processing results ready
+[Tue Dec 29 11:23:44 2026]  output:Ave Values = 0.209317 0.000011 0.002957 493.556989 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:44 2026]  output:7 4.43e+05 1.41e+04 3.59e+04 3.03e+00
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.774031e+00
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.073338e-02
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:44 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.933840e-01
+[Tue Dec 29 11:23:44 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:44 2026] Processing results ready
+[Tue Dec 29 11:23:45 2026]  output:Ave Values = 0.208727 0.000001 0.002048 -25567.962528 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:45 2026]  output:8 5.02e+05 1.16e+04 3.20e+04 1.34e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.599323e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.158486e-02
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 3.752192e-01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:45 2026] Processing results ready
+[Tue Dec 29 11:23:45 2026]  output:Ave Values = 0.207600 -0.000030 0.001633 -37967.940309 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:45 2026]  output:9 5.26e+05 1.09e+04 5.19e+04 1.87e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.664621e+01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 1.113546e-01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 7.323890e-01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:45 2026] Processing results ready
+[Tue Dec 29 11:23:45 2026]  output:Ave Values = 0.210784 0.000077 -0.010810 -774337.255872 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:45 2026]  output:10 1.70e+06 1.50e+04 1.49e+05 5.89e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.247881e+02
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.841350e-01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.289159e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:45 2026] Processing results ready
+[Tue Dec 29 11:23:45 2026]  output:Ave Values = 0.216386 -0.000237 0.000663 -445944.245638 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:45 2026]  output:11 7.81e+07 2.34e+05 3.85e+05 9.97e+01
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 6.399235e+02
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.968909e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:45 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.986359e+00
+[Tue Dec 29 11:23:45 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:46 2026] Processing results ready
+[Tue Dec 29 11:23:46 2026]  output:Ave Values = 0.208009 -0.000322 0.001027 -284817.501280 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:46 2026]  output:12 7.49e+07 3.02e+05 7.37e+05 3.88e+01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 4.076098e+02
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.499510e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.178497e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:46 2026] Processing results ready
+[Tue Dec 29 11:23:46 2026]  output:Ave Values = 0.207770 -0.000263 0.001123 -196364.298137 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:46 2026]  output:13 4.83e+07 2.51e+05 5.26e+05 1.92e+01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.491609e+02
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.298187e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.249778e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:46 2026] Processing results ready
+[Tue Dec 29 11:23:46 2026]  output:Ave Values = 0.207760 -0.000209 0.001491 -139318.062709 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:46 2026]  output:14 3.98e+07 2.08e+05 4.35e+05 1.30e+01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.518350e+02
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.115647e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.898782e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:46 2026]  output:Ave Values = 0.206800 -0.000205 0.001644 -101820.529482 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:46 2026]  output:15 2.87e+07 1.63e+05 3.36e+05 1.28e+01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 9.711795e+01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.485439e-01
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:46 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.210530e+00
+[Tue Dec 29 11:23:46 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:46 2026] Processing results ready
+[Tue Dec 29 11:23:47 2026]  output:Ave Values = 0.208162 -0.000097 0.009241 747764.583266 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:47 2026]  output:16 2.04e+07 1.23e+05 2.52e+05 8.50e+00
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.897738e+02
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.561847e-01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.466191e+00
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:47 2026] Processing results ready
+[Tue Dec 29 11:23:47 2026]  output:Ave Values = 0.211789 0.000116 0.003225 395600.793517 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:47 2026]  output:17 6.45e+07 1.05e+05 7.85e+05 5.82e+01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.522854e+02
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.346758e-01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.968668e+00
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:47 2026] Processing results ready
+[Tue Dec 29 11:23:47 2026]  output:Ave Values = 0.208340 -0.000127 0.002583 223104.864219 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:47 2026]  output:18 5.36e+07 1.38e+05 6.59e+05 2.56e+01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.495806e+02
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.777236e-01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.021244e+00
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:47 2026] Processing results ready
+[Tue Dec 29 11:23:47 2026]  output:Ave Values = 0.207840 -0.000312 0.002527 132620.122691 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:47 2026]  output:19 4.57e+07 1.35e+05 7.71e+05 1.30e+01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.436473e+02
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.792313e-01
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:47 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.740284e+00
+[Tue Dec 29 11:23:47 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:47 2026] Processing results ready
+[Tue Dec 29 11:23:48 2026]  output:Ave Values = 0.208170 -0.000363 0.002704 83903.122801 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:48 2026]  output:20 3.27e+07 1.13e+05 6.00e+05 8.94e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 9 Residual = 2.235167e+02
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.568160e-01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.966310e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:48 2026] Processing results ready
+[Tue Dec 29 11:23:48 2026]  output:Ave Values = 0.208286 -0.000376 0.002621 55152.586969 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:48 2026]  output:21 2.31e+07 8.49e+04 4.31e+05 8.52e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 1.146382e+02
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 8 Residual = 5.087870e-01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.223234e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:48 2026] Processing results ready
+[Tue Dec 29 11:23:48 2026]  output:Ave Values = 0.208947 -0.000289 0.003245 45168.052344 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:48 2026]  output:22 1.63e+07 6.79e+04 3.20e+05 6.82e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 12 Residual = 1.150046e+02
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 5.429964e-01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.756831e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:48 2026] Processing results ready
+[Tue Dec 29 11:23:48 2026]  output:Ave Values = 0.209624 0.000166 0.005762 77538.313352 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:48 2026]  output:23 1.18e+07 5.55e+04 2.44e+05 6.06e+00
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 6.831069e+01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 4.560093e-01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:48 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.014370e-01
+[Tue Dec 29 11:23:48 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:48 2026] Processing results ready
+[Tue Dec 29 11:23:49 2026]  output:Ave Values = 0.210158 0.000188 0.004544 48255.747088 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:49 2026]  output:24 1.08e+07 5.20e+04 1.87e+05 6.05e+00
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.954302e+01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.695714e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.745165e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:49 2026] Processing results ready
+[Tue Dec 29 11:23:49 2026]  output:Ave Values = 0.211331 0.000292 0.004450 39846.395531 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:49 2026]  output:25 9.07e+06 4.92e+04 1.59e+05 4.40e+00
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 4.913297e+01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.010000 Iterations = 9 Residual = 2.870558e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.926799e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:49 2026] Processing results ready
+[Tue Dec 29 11:23:49 2026]  output:Ave Values = 0.213522 0.000337 0.003903 24131.081035 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:49 2026]  output:26 7.77e+06 4.56e+04 1.38e+05 5.52e+00
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.279587e+01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.451117e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.841482e-01
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:49 2026] Processing results ready
+[Tue Dec 29 11:23:49 2026]  output:Ave Values = 0.213318 0.000154 0.003881 28593.331635 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:49 2026]  output:27 6.78e+06 4.12e+04 1.25e+05 3.13e+00
+[Tue Dec 29 11:23:49 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:49 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.947789e+01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.057915e-01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.860707e-01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:50 2026] Processing results ready
+[Tue Dec 29 11:23:50 2026]  output:Ave Values = 0.213032 -0.001385 -0.006029 -247500.050030 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:50 2026]  output:28 5.83e+06 3.62e+04 1.01e+05 2.71e+00
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 4.540763e+01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.717507e-01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.162052e+00
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:50 2026] Processing results ready
+[Tue Dec 29 11:23:50 2026]  output:Ave Values = 0.220415 -0.000163 0.001146 -125199.481870 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:50 2026]  output:29 1.07e+07 4.75e+04 1.67e+05 1.80e+01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.595331e+01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.889427e-01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 1.104722e+00
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:50 2026] Processing results ready
+[Tue Dec 29 11:23:50 2026]  output:Ave Values = 0.216603 -0.000231 0.001377 -89721.429504 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:50 2026]  output:30 1.00e+07 4.05e+04 2.35e+05 7.19e+00
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.517722e+01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.587214e-01
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:50 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.159523e+00
+[Tue Dec 29 11:23:50 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:50 2026] Processing results ready
+[Tue Dec 29 11:23:51 2026]  output:Ave Values = 0.215623 -0.000232 0.001233 -68307.237030 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:51 2026]  output:31 9.81e+06 3.80e+04 2.58e+05 4.44e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.008000 Iterations = 9 Residual = 6.000048e+01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.388046e-01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 9.182453e-01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:51 2026]  output:Ave Values = 0.214644 -0.000252 0.000761 -64659.734539 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:51 2026]  output:32 8.85e+06 3.88e+04 2.41e+05 2.56e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.998107e+01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.647657e-01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 9 Residual = 1.437241e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:51 2026] Processing results ready
+[Tue Dec 29 11:23:51 2026]  output:Ave Values = 0.245375 -0.001340 0.015145 280215.224424 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:51 2026]  output:33 8.27e+06 3.46e+04 1.95e+05 1.88e+02
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 12 Residual = 1.196722e+02
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 12 Residual = 2.031795e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.669902e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:51 2026] Processing results ready
+[Tue Dec 29 11:23:51 2026]  output:Ave Values = 0.219843 -0.001606 0.008423 144057.431206 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:51 2026]  output:34 1.54e+07 3.26e+05 4.71e+05 9.04e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 9.411883e+01
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 1.618625e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:51 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.627613e+00
+[Tue Dec 29 11:23:51 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:52 2026] Processing results ready
+[Tue Dec 29 11:23:52 2026]  output:Ave Values = 0.214825 -0.001437 0.004506 86517.680387 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:52 2026]  output:35 1.02e+07 2.05e+05 2.39e+05 3.53e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 7.843998e+01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.145690e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.411453e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:52 2026] Processing results ready
+[Tue Dec 29 11:23:52 2026]  output:Ave Values = 0.215166 -0.001304 0.004265 70079.775992 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:52 2026]  output:36 8.33e+06 1.80e+05 1.71e+05 3.63e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 4.124163e+01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 1.240142e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 8.062477e-01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:52 2026] Processing results ready
+[Tue Dec 29 11:23:52 2026]  output:Ave Values = 0.217954 -0.001200 0.003849 58809.346955 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:52 2026]  output:37 7.12e+06 1.67e+05 1.33e+05 5.47e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.861772e+01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 1.089613e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 9.634673e-01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:52 2026] Processing results ready
+[Tue Dec 29 11:23:52 2026]  output:Ave Values = 0.217278 -0.001149 0.004118 57705.143009 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:52 2026]  output:38 6.46e+06 1.48e+05 1.15e+05 3.23e+00
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 5.337469e+01
+[Tue Dec 29 11:23:52 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:52 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.275056e+00
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.167552e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:53 2026] Processing results ready
+[Tue Dec 29 11:23:53 2026]  output:Ave Values = 0.219444 -0.001034 0.003297 42839.914005 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:53 2026]  output:39 5.72e+06 1.29e+05 9.28e+04 7.21e+00
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.891778e+01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.725182e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 6.599121e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:53 2026] Processing results ready
+[Tue Dec 29 11:23:53 2026]  output:Ave Values = 0.219320 -0.000925 0.002825 36737.176948 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:53 2026]  output:40 5.08e+06 1.15e+05 7.63e+04 2.85e+00
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 12 Residual = 2.900346e+01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 9 Residual = 9.569800e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.532724e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:53 2026] Processing results ready
+[Tue Dec 29 11:23:53 2026]  output:Ave Values = 0.219303 -0.001755 -0.010064 -576728.711691 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:53 2026]  output:41 4.53e+06 1.02e+05 6.51e+04 4.33e+00
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 9.390033e+01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 6.080219e-01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.364492e+00
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:53 2026] Processing results ready
+[Tue Dec 29 11:23:53 2026]  output:Ave Values = 0.222718 -0.001150 -0.000099 -325572.486965 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:53 2026]  output:42 2.01e+07 1.41e+05 5.32e+05 2.82e+01
+[Tue Dec 29 11:23:53 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:53 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.297561e+02
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.461422e-01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.605329e-01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:54 2026] Processing results ready
+[Tue Dec 29 11:23:54 2026]  output:Ave Values = 0.218006 -0.000829 0.001235 -203014.558856 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:54 2026]  output:43 1.86e+07 9.38e+04 1.82e+05 1.11e+01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.224987e+02
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.018958e-01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.369186e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:54 2026] Processing results ready
+[Tue Dec 29 11:23:54 2026]  output:Ave Values = 0.217056 -0.000781 -0.001875 -590533.270007 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:54 2026]  output:44 1.64e+07 8.91e+04 2.71e+05 5.74e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.007000 Iterations = 10 Residual = 8.779560e+01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.941079e-01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.220249e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:54 2026] Processing results ready
+[Tue Dec 29 11:23:54 2026]  output:Ave Values = 0.216932 -0.000833 -0.000151 -352144.394800 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:54 2026]  output:45 1.50e+07 8.15e+04 2.88e+05 8.88e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.092990e+02
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.115183e-01
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.175952e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:54 2026] Processing results ready
+[Tue Dec 29 11:23:54 2026]  output:Ave Values = 0.216325 -0.000753 0.000589 -230703.037176 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:54 2026]  output:46 1.36e+07 8.14e+04 2.28e+05 5.41e+00
+[Tue Dec 29 11:23:54 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:54 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.433644e+01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 6.346597e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 11 Residual = 1.146074e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:55 2026] Processing results ready
+[Tue Dec 29 11:23:55 2026]  output:Ave Values = 0.215517 -0.000656 0.000766 -165275.442961 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:55 2026]  output:47 1.10e+07 7.47e+04 2.30e+05 3.58e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.291858e+01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.921344e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 8.220346e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:55 2026] Processing results ready
+[Tue Dec 29 11:23:55 2026]  output:Ave Values = 0.215790 -0.000551 0.000876 -122729.725807 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:55 2026]  output:48 8.30e+06 6.48e+04 1.86e+05 3.10e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.073469e+01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.215278e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 6.674450e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:55 2026] Processing results ready
+[Tue Dec 29 11:23:55 2026]  output:Ave Values = 0.216064 -0.000540 0.000517 -103382.133370 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:55 2026]  output:49 7.46e+06 5.66e+04 1.61e+05 2.47e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.925466e+01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.853983e-01
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.266174e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:55 2026] Processing results ready
+[Tue Dec 29 11:23:55 2026]  output:Ave Values = 0.215705 -0.000472 0.000939 -78648.529544 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:55 2026]  output:50 5.30e+06 4.96e+04 1.27e+05 2.40e+00
+[Tue Dec 29 11:23:55 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:55 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.904927e+01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 9 Residual = 1.813196e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.027935e+00
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:56 2026] Processing results ready
+[Tue Dec 29 11:23:56 2026]  output:Ave Values = 0.215509 -0.000378 0.001318 -64306.038971 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:56 2026]  output:51 4.84e+06 4.45e+04 1.10e+05 1.87e+00
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.719473e+01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 3.723739e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.168806e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:56 2026] Processing results ready
+[Tue Dec 29 11:23:56 2026]  output:Ave Values = 0.215835 -0.000250 0.001702 -51179.227059 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:56 2026]  output:52 4.11e+06 4.03e+04 9.17e+04 2.11e+00
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 11 Residual = 1.906082e+01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.424410e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.378809e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:56 2026] Processing results ready
+[Tue Dec 29 11:23:56 2026]  output:Ave Values = 0.216280 -0.000208 0.001693 -41611.073810 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:56 2026]  output:53 3.62e+06 3.65e+04 7.89e+04 1.93e+00
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.310600e+01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 8 Residual = 2.004221e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:56 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.056739e-01
+[Tue Dec 29 11:23:56 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:57 2026] Processing results ready
+[Tue Dec 29 11:23:57 2026]  output:Ave Values = 0.216295 -0.000252 0.000841 -46136.387713 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:57 2026]  output:54 3.17e+06 3.34e+04 6.91e+04 1.90e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.128223e+01
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.649339e-01
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.123079e-01
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:57 2026] Processing results ready
+[Tue Dec 29 11:23:57 2026]  output:Ave Values = 0.216444 -0.002309 0.026318 2001097.605488 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:57 2026]  output:55 2.77e+06 3.08e+04 6.15e+04 3.15e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.092074e+03
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 4.747267e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.994598e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:57 2026] Processing results ready
+[Tue Dec 29 11:23:57 2026]  output:Ave Values = 0.222222 -0.000036 0.002790 1151144.673667 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:57 2026]  output:56 1.97e+08 4.76e+05 9.49e+05 1.78e+02
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 1.628964e+03
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.243646e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.421311e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:57 2026] Processing results ready
+[Tue Dec 29 11:23:57 2026]  output:Ave Values = 0.211511 -0.000903 0.002419 718090.239641 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:57 2026]  output:57 1.92e+08 7.21e+05 1.94e+06 6.14e+01
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.541053e+03
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.659787e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:57 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 8.027481e+00
+[Tue Dec 29 11:23:57 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:58 2026] Processing results ready
+[Tue Dec 29 11:23:58 2026]  output:Ave Values = 0.210292 -0.001388 0.002024 476530.773512 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:58 2026]  output:58 1.66e+08 6.93e+05 1.83e+06 3.20e+01
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 9.196373e+02
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.328409e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 6.643258e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:58 2026] Processing results ready
+[Tue Dec 29 11:23:58 2026]  output:Ave Values = 0.210704 -0.001532 0.001714 331095.045879 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:58 2026]  output:59 1.19e+08 5.48e+05 1.37e+06 2.10e+01
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.423975e+02
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.122506e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 4.683150e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:58 2026] Processing results ready
+[Tue Dec 29 11:23:58 2026]  output:Ave Values = 0.211342 -0.001399 0.001494 235933.583168 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:58 2026]  output:60 8.35e+07 3.51e+05 1.00e+06 1.74e+01
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 3.130295e+02
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.100550e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.194897e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:58 2026] Processing results ready
+[Tue Dec 29 11:23:58 2026]  output:Ave Values = 0.211850 -0.001178 0.001533 173832.496813 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:58 2026]  output:61 5.87e+07 2.51e+05 7.23e+05 1.57e+01
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.872614e+02
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.137461e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:58 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.503606e+00
+[Tue Dec 29 11:23:58 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:59 2026] Processing results ready
+[Tue Dec 29 11:23:59 2026]  output:Ave Values = 0.217826 -0.000956 0.001230 140919.488749 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:59 2026]  output:62 5.38e+07 2.56e+05 6.16e+05 1.18e+01
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.357349e+02
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.111336e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.224954e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:59 2026] Processing results ready
+[Tue Dec 29 11:23:59 2026]  output:Ave Values = 0.214617 -0.000844 0.001576 109760.817826 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:59 2026]  output:63 3.42e+07 2.08e+05 4.26e+05 1.26e+01
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.297979e+02
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.461417e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.055000e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:59 2026] Processing results ready
+[Tue Dec 29 11:23:59 2026]  output:Ave Values = 0.215341 -0.000603 0.001624 91043.580297 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:59 2026]  output:64 3.18e+07 2.05e+05 3.70e+05 9.15e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 9.847009e+01
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.451945e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.008000 Iterations = 10 Residual = 1.335422e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 4
+[Tue Dec 29 11:23:59 2026] Processing results ready
+[Tue Dec 29 11:23:59 2026]  output:Ave Values = 0.215496 -0.000424 0.001031 66155.337724 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:23:59 2026]  output:65 2.68e+07 1.88e+05 3.13e+05 7.16e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 1
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 8.713300e+01
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 2
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 1.031676e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 3
+[Tue Dec 29 11:23:59 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.576405e+00
+[Tue Dec 29 11:23:59 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:00 2026] Processing results ready
+[Tue Dec 29 11:24:00 2026]  output:Ave Values = 0.216892 -0.000296 0.001108 58921.184908 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:00 2026]  output:66 2.28e+07 1.68e+05 2.69e+05 6.47e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.888827e+02
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 9.888409e-01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 1.957473e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:00 2026] Processing results ready
+[Tue Dec 29 11:24:00 2026]  output:Ave Values = 0.218713 -0.000176 0.001325 55705.750909 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:00 2026]  output:67 1.95e+07 1.39e+05 2.29e+05 6.00e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.150916e+02
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.087279e-01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 1.081557e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:00 2026] Processing results ready
+[Tue Dec 29 11:24:00 2026]  output:Ave Values = 0.217928 -0.000055 0.000772 46138.435229 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:00 2026]  output:68 1.67e+07 1.21e+05 1.99e+05 4.52e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.164111e+02
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 9 Residual = 5.493896e-01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 1.258208e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:00 2026] Processing results ready
+[Tue Dec 29 11:24:00 2026]  output:Ave Values = 0.216690 0.000044 0.000257 35252.427583 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:00 2026]  output:69 1.49e+07 1.06e+05 1.70e+05 5.10e+00
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.627306e+01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.712162e-01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:00 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 8.070405e-01
+[Tue Dec 29 11:24:00 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:01 2026] Processing results ready
+[Tue Dec 29 11:24:01 2026]  output:Ave Values = 0.217098 0.000142 0.000141 38525.332681 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:01 2026]  output:70 1.30e+07 9.25e+04 1.53e+05 4.13e+00
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 7.385073e+01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.386134e-01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.373958e+00
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:01 2026] Processing results ready
+[Tue Dec 29 11:24:01 2026]  output:Ave Values = 0.220537 0.000232 0.000444 32766.772814 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:01 2026]  output:71 1.13e+07 8.17e+04 1.38e+05 8.91e+00
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.272763e+01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 5.060606e-01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 9.626522e-01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:01 2026] Processing results ready
+[Tue Dec 29 11:24:01 2026]  output:Ave Values = 0.220679 0.000835 0.012356 401792.765333 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:01 2026]  output:72 9.77e+06 7.22e+04 1.22e+05 3.72e+00
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 1.715022e+02
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.363825e-01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.531740e+00
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:01 2026] Processing results ready
+[Tue Dec 29 11:24:01 2026]  output:Ave Values = 0.224315 0.000766 0.003909 244675.429862 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:01 2026]  output:73 1.82e+07 1.40e+05 3.48e+05 2.74e+01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 9.649821e+01
+[Tue Dec 29 11:24:01 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:01 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 7.028658e-01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 1.562609e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:02 2026] Processing results ready
+[Tue Dec 29 11:24:02 2026]  output:Ave Values = 0.217722 0.000608 0.002423 162822.284212 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:02 2026]  output:74 1.67e+07 8.67e+04 2.14e+05 1.12e+01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 8.888375e+01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.053381e-01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.453304e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:02 2026] Processing results ready
+[Tue Dec 29 11:24:02 2026]  output:Ave Values = 0.215809 0.000621 0.001756 112011.877385 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:02 2026]  output:75 1.46e+07 9.53e+04 2.61e+05 5.80e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.800124e+01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.940898e-01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.895383e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:02 2026] Processing results ready
+[Tue Dec 29 11:24:02 2026]  output:Ave Values = 0.215116 0.000656 0.001700 84477.355549 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:02 2026]  output:76 1.09e+07 8.12e+04 2.11e+05 4.35e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 4.696788e+01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.782213e-01
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.404073e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:02 2026] Processing results ready
+[Tue Dec 29 11:24:02 2026]  output:Ave Values = 0.215278 0.000709 0.002350 76154.849229 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:02 2026]  output:77 6.52e+06 6.56e+04 1.64e+05 3.32e+00
+[Tue Dec 29 11:24:02 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:02 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.389013e+01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.048007e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.092414e+00
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:03 2026] Processing results ready
+[Tue Dec 29 11:24:03 2026]  output:Ave Values = 0.215994 0.000817 0.001748 56829.093473 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:03 2026]  output:78 6.36e+06 5.74e+04 1.30e+05 1.55e+01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.871568e+01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.523763e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 9.746923e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:03 2026] Processing results ready
+[Tue Dec 29 11:24:03 2026]  output:Ave Values = 0.216818 0.000771 0.001240 40359.449690 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:03 2026]  output:79 5.24e+06 4.72e+04 1.13e+05 3.96e+00
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 15 Residual = 3.719071e+01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 3.224554e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.567649e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:03 2026] Processing results ready
+[Tue Dec 29 11:24:03 2026]  output:Ave Values = 0.215012 0.000275 0.002910 161862.735029 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:03 2026]  output:80 4.89e+06 4.12e+04 9.98e+04 5.28e+00
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 7.692126e+01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.564024e-01
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:03 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.257418e+00
+[Tue Dec 29 11:24:03 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:03 2026] Processing results ready
+[Tue Dec 29 11:24:04 2026]  output:Ave Values = 0.221922 0.000438 0.002281 106003.560399 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:04 2026]  output:81 1.29e+07 3.81e+04 5.51e+05 1.85e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 8.149327e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.862256e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 9.687780e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:04 2026] Processing results ready
+[Tue Dec 29 11:24:04 2026]  output:Ave Values = 0.221672 0.000526 0.001671 79535.404671 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:04 2026]  output:82 1.06e+07 2.94e+04 1.66e+05 1.14e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 6.791122e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.201623e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 8.933661e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:04 2026] Processing results ready
+[Tue Dec 29 11:24:04 2026]  output:Ave Values = 0.220086 0.000483 0.001209 74232.220116 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:04 2026]  output:83 8.78e+06 2.91e+04 1.30e+05 3.21e+00
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 7.855209e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.087782e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.106515e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:04 2026] Processing results ready
+[Tue Dec 29 11:24:04 2026]  output:Ave Values = 0.219033 0.000553 0.001952 75118.636877 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:04 2026]  output:84 8.88e+06 2.67e+04 1.16e+05 4.23e+00
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.806469e+01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.962997e-02
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:04 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.318535e-01
+[Tue Dec 29 11:24:04 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:04 2026] Processing results ready
+[Tue Dec 29 11:24:05 2026]  output:Ave Values = 0.220056 0.000548 0.001471 55488.582319 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:05 2026]  output:85 7.62e+06 2.39e+04 1.29e+05 3.90e+00
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 5.561567e+01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.213288e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.008690e+00
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:05 2026] Processing results ready
+[Tue Dec 29 11:24:05 2026]  output:Ave Values = 0.218876 0.000473 0.001315 54254.959848 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:05 2026]  output:86 6.50e+06 2.17e+04 1.29e+05 4.03e+00
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 7 Residual = 4.277542e+01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.411642e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 6.811819e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:05 2026] Processing results ready
+[Tue Dec 29 11:24:05 2026]  output:Ave Values = 0.252466 0.000178 0.000519 39543.706751 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:05 2026]  output:87 6.85e+06 2.27e+04 9.32e+04 1.76e+02
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 4.482370e+01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.767558e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 12 Residual = 1.501663e+00
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:05 2026] Processing results ready
+[Tue Dec 29 11:24:05 2026]  output:Ave Values = 0.226133 0.000276 -0.000109 13052.672857 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:05 2026]  output:88 7.09e+06 5.08e+04 2.56e+05 1.18e+01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 5.280650e+01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.518627e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:05 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 12 Residual = 8.010781e-01
+[Tue Dec 29 11:24:05 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:05 2026] Processing results ready
+[Tue Dec 29 11:24:06 2026]  output:Ave Values = 0.222161 0.000266 0.000181 29836.676459 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:06 2026]  output:89 6.36e+06 3.14e+04 1.81e+05 4.72e+00
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 8 Residual = 2.311240e+01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.639038e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.366403e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:06 2026] Processing results ready
+[Tue Dec 29 11:24:06 2026]  output:Ave Values = 0.222125 0.000313 0.000487 22362.595101 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:06 2026]  output:90 6.79e+06 2.36e+04 8.90e+04 6.41e+00
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 4.591220e+01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.594529e-02
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.804158e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:06 2026] Processing results ready
+[Tue Dec 29 11:24:06 2026]  output:Ave Values = 0.220878 0.000321 0.001009 36311.893559 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:06 2026]  output:91 5.92e+06 2.03e+04 8.34e+04 3.78e+00
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.995396e+01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.090044e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.837839e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:06 2026] Processing results ready
+[Tue Dec 29 11:24:06 2026]  output:Ave Values = 0.220423 0.000397 0.001603 34943.839074 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:06 2026]  output:92 6.20e+06 1.82e+04 6.46e+04 2.97e+00
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.195719e+01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 9.627910e-02
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:06 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.735890e-01
+[Tue Dec 29 11:24:06 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:07 2026] Processing results ready
+[Tue Dec 29 11:24:07 2026]  output:Ave Values = 0.220814 0.000357 0.002033 26972.273845 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:07 2026]  output:93 5.47e+06 1.80e+04 6.64e+04 3.40e+00
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.150090e+01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.646322e-02
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.208158e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:07 2026] Processing results ready
+[Tue Dec 29 11:24:07 2026]  output:Ave Values = 0.221099 0.000308 -0.008591 19387.996013 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:07 2026]  output:94 4.78e+06 1.77e+04 7.36e+04 3.13e+00
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 1.913444e+01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.141877e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 7.269480e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:07 2026] Processing results ready
+[Tue Dec 29 11:24:07 2026]  output:Ave Values = 0.223017 0.000491 0.000519 16428.881423 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:07 2026]  output:95 3.95e+06 1.82e+04 1.05e+05 4.19e+00
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 3.272061e+01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.516393e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.849198e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:07 2026] Processing results ready
+[Tue Dec 29 11:24:07 2026]  output:Ave Values = 0.220973 0.000477 0.000017 9941.619006 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:07 2026]  output:96 3.96e+06 1.81e+04 8.53e+04 1.87e+00
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.802194e+01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.343973e-02
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:07 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.542622e-01
+[Tue Dec 29 11:24:07 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:08 2026] Processing results ready
+[Tue Dec 29 11:24:08 2026]  output:Ave Values = 0.220134 0.000129 -0.010945 -457120.398147 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:08 2026]  output:97 3.76e+06 1.50e+04 6.37e+04 3.75e+00
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 6.154576e+01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.387790e-01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.610520e+00
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:08 2026] Processing results ready
+[Tue Dec 29 11:24:08 2026]  output:Ave Values = 0.224099 0.000609 -0.002384 -264777.490320 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:08 2026]  output:98 1.21e+07 8.71e+04 3.66e+05 2.02e+01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 7.367190e+01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.710214e-01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.128055e+00
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:08 2026] Processing results ready
+[Tue Dec 29 11:24:08 2026]  output:Ave Values = 0.219843 0.000583 -0.000673 -172239.459089 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:08 2026]  output:99 1.14e+07 3.73e+04 1.28e+05 7.67e+00
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 7.539864e+01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.451685e-01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.012000 Iterations = 11 Residual = 8.049335e-01
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:08 2026] Processing results ready
+[Tue Dec 29 11:24:08 2026]  output:Ave Values = 0.218866 0.000620 -0.000092 -120806.364033 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:08 2026]  output:100 1.01e+07 3.87e+04 1.77e+05 4.10e+00
+[Tue Dec 29 11:24:08 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:08 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 4.788507e+01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.736200e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 6.703168e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:09 2026] Processing results ready
+[Tue Dec 29 11:24:09 2026]  output:Ave Values = 0.218474 0.000662 0.000405 -90005.939397 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:09 2026]  output:101 7.42e+06 3.57e+04 1.58e+05 2.93e+00
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 2.640766e+01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.111364e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 4.997312e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:09 2026] Processing results ready
+[Tue Dec 29 11:24:09 2026]  output:Ave Values = 0.218221 0.000674 0.000677 -70422.657547 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:09 2026]  output:102 5.43e+06 3.00e+04 1.29e+05 2.42e+00
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 4.626065e+01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.596276e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 4.262862e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:09 2026] Processing results ready
+[Tue Dec 29 11:24:09 2026]  output:Ave Values = 0.219445 0.000611 0.001190 -54918.960471 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:09 2026]  output:103 4.97e+06 2.81e+04 1.12e+05 5.59e+01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 3.427539e+01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.037710e-01
+[Tue Dec 29 11:24:09 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:09 2026]  output:Iteration Solve time: CPU time = 0.009000 Iterations = 10 Residual = 9.047197e-01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:10 2026] Processing results ready
+[Tue Dec 29 11:24:10 2026]  output:Ave Values = 0.219154 0.002730 -0.014444 -958529.399210 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:10 2026]  output:104 4.22e+06 2.50e+04 9.61e+04 1.99e+00
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.458692e+02
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 6.254868e-01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 9.254120e-01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:10 2026] Processing results ready
+[Tue Dec 29 11:24:10 2026]  output:Ave Values = 0.223440 0.000831 -0.000139 -565970.910882 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:10 2026]  output:105 2.96e+07 8.86e+04 2.49e+05 3.28e+01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.919372e+02
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.941695e-01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.697008e+00
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:10 2026] Processing results ready
+[Tue Dec 29 11:24:10 2026]  output:Ave Values = 0.215737 0.000807 0.000590 -364615.570243 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:10 2026]  output:106 2.75e+07 1.12e+05 5.27e+05 1.33e+01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 10 Residual = 1.859990e+02
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.122888e-01
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.035288e+00
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:10 2026] Processing results ready
+[Tue Dec 29 11:24:10 2026]  output:Ave Values = 0.214460 0.000806 0.000842 -255293.195820 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:10 2026]  output:107 2.42e+07 1.02e+05 5.15e+05 6.87e+00
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.021738e+02
+[Tue Dec 29 11:24:10 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:10 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 9 Residual = 6.653415e-01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.805493e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:11 2026] Processing results ready
+[Tue Dec 29 11:24:11 2026]  output:Ave Values = 0.214320 0.000738 0.001151 -192001.749956 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:11 2026]  output:108 1.75e+07 8.02e+04 3.86e+05 4.52e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.663343e+01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.785527e-01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.440927e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:11 2026] Processing results ready
+[Tue Dec 29 11:24:11 2026]  output:Ave Values = 0.214490 0.000647 0.001594 -143916.387665 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:11 2026]  output:109 1.23e+07 5.84e+04 2.71e+05 4.12e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.101694e+01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.743801e-01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.970822e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:11 2026] Processing results ready
+[Tue Dec 29 11:24:11 2026]  output:Ave Values = 0.214943 0.001790 0.012215 246814.275844 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:11 2026]  output:110 8.99e+06 4.46e+04 2.07e+05 3.46e+00
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.998107e+01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.817579e-01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 9.673571e-01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:11 2026] Processing results ready
+[Tue Dec 29 11:24:11 2026]  output:Ave Values = 0.216800 0.000810 0.003653 118359.109156 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:11 2026]  output:111 9.64e+06 5.04e+04 2.42e+05 1.18e+01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 6.339132e+01
+[Tue Dec 29 11:24:11 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:11 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.566174e-01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.488733e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:12 2026] Processing results ready
+[Tue Dec 29 11:24:12 2026]  output:Ave Values = 0.214704 0.000609 0.002998 67135.203329 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:12 2026]  output:112 1.03e+07 4.04e+04 1.65e+05 5.24e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.349958e+01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.460940e-01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.567333e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:12 2026] Processing results ready
+[Tue Dec 29 11:24:12 2026]  output:Ave Values = 0.214110 0.000390 0.002447 41578.417927 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:12 2026]  output:113 8.40e+06 3.66e+04 1.72e+05 3.16e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.210195e+01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.893523e-01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.376142e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:12 2026] Processing results ready
+[Tue Dec 29 11:24:12 2026]  output:Ave Values = 0.214444 0.000614 -0.002891 -49725.129246 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:12 2026]  output:114 7.73e+06 3.32e+04 1.54e+05 2.42e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.530038e+01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.725438e-01
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.216315e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:12 2026] Processing results ready
+[Tue Dec 29 11:24:12 2026]  output:Ave Values = 0.215226 0.000235 0.002072 593020.622177 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:12 2026]  output:115 4.40e+06 3.66e+04 1.49e+05 3.54e+00
+[Tue Dec 29 11:24:12 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:12 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.311744e+02
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.066231e-01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 8.602338e-01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:13 2026] Processing results ready
+[Tue Dec 29 11:24:13 2026]  output:Ave Values = 0.215448 0.000562 0.002032 315072.457992 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:13 2026]  output:116 1.32e+07 2.74e+04 1.89e+05 9.37e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.953608e+01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.471867e-01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.977426e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:13 2026] Processing results ready
+[Tue Dec 29 11:24:13 2026]  output:Ave Values = 0.214054 0.000574 0.001960 185016.072551 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:13 2026]  output:117 1.15e+07 2.42e+04 2.27e+05 5.81e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.052762e+01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.938656e-01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.599309e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:13 2026] Processing results ready
+[Tue Dec 29 11:24:13 2026]  output:Ave Values = 0.213752 0.000521 0.001706 106872.314105 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:13 2026]  output:118 7.50e+06 2.30e+04 2.13e+05 3.47e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.107991e+01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.531927e-01
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:13 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.390157e+00
+[Tue Dec 29 11:24:13 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:13 2026] Processing results ready
+[Tue Dec 29 11:24:14 2026]  output:Ave Values = 0.215530 0.000527 0.002029 67905.236601 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:14 2026]  output:119 5.34e+06 1.87e+04 1.78e+05 6.57e+00
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.464429e+01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.006199e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.706311e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:14 2026] Processing results ready
+[Tue Dec 29 11:24:14 2026]  output:Ave Values = 0.215269 0.000453 0.001931 45559.835761 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:14 2026]  output:120 5.21e+06 1.98e+04 1.16e+05 2.20e+00
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.030888e+01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.218807e-02
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.821141e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:14 2026] Processing results ready
+[Tue Dec 29 11:24:14 2026]  output:Ave Values = 0.215272 0.000487 0.002696 34936.679033 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:14 2026]  output:121 4.04e+06 1.51e+04 9.59e+04 1.94e+00
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.567795e+01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.506260e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.018935e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:14 2026] Processing results ready
+[Tue Dec 29 11:24:14 2026]  output:Ave Values = 0.215940 0.000550 0.002409 23864.842617 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:14 2026]  output:122 3.58e+06 1.52e+04 8.65e+04 1.52e+00
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.201760e+01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.130329e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:14 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.798420e-01
+[Tue Dec 29 11:24:14 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:15 2026] Processing results ready
+[Tue Dec 29 11:24:15 2026]  output:Ave Values = 0.216487 0.000626 0.002353 17160.567635 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:15 2026]  output:123 2.97e+06 1.44e+04 7.45e+04 1.43e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 9.972863e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 8.959395e-02
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.052849e-01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:15 2026] Processing results ready
+[Tue Dec 29 11:24:15 2026]  output:Ave Values = 0.216836 0.000667 -0.001941 14506.844088 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:15 2026]  output:124 2.53e+06 1.34e+04 6.64e+04 1.34e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.377952e+01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.458674e-02
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.183423e-01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:15 2026] Processing results ready
+[Tue Dec 29 11:24:15 2026]  output:Ave Values = 0.218593 0.000588 0.000399 1832.443160 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:15 2026]  output:125 1.82e+06 1.23e+04 7.42e+04 2.37e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 9.429767e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 6.077347e-02
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.610608e-01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:15 2026] Processing results ready
+[Tue Dec 29 11:24:15 2026]  output:Ave Values = 0.217637 0.000636 -0.000419 -10163.805012 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:15 2026]  output:126 1.87e+06 1.28e+04 5.89e+04 1.76e+00
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.142395e+01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 4.699223e-02
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:15 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.097532e-01
+[Tue Dec 29 11:24:15 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:16 2026] Processing results ready
+[Tue Dec 29 11:24:16 2026]  output:Ave Values = 0.217786 0.005215 0.007460 510207.552908 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:16 2026]  output:127 1.59e+06 1.13e+04 5.48e+04 2.32e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.948386e+02
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.176595e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 4.479659e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:16 2026] Processing results ready
+[Tue Dec 29 11:24:16 2026]  output:Ave Values = 0.225004 0.000946 -0.000417 296311.968484 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:16 2026]  output:128 6.83e+07 2.98e+05 7.04e+05 1.14e+02
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 10 Residual = 6.687130e+02
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.329321e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.317685e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:16 2026] Processing results ready
+[Tue Dec 29 11:24:16 2026]  output:Ave Values = 0.217378 0.000971 -0.000753 182973.606216 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:16 2026]  output:129 6.76e+07 2.69e+05 4.56e+05 3.55e+01
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.750363e+02
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.209786e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.827210e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:16 2026] Processing results ready
+[Tue Dec 29 11:24:16 2026]  output:Ave Values = 0.214593 0.001090 -0.001715 74335.336245 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:16 2026]  output:130 5.77e+07 2.64e+05 5.41e+05 1.80e+01
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.423573e+02
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.196397e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:16 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.215545e+00
+[Tue Dec 29 11:24:16 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:17 2026] Processing results ready
+[Tue Dec 29 11:24:17 2026]  output:Ave Values = 0.216289 0.001137 -0.001234 56493.517584 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:17 2026]  output:131 4.04e+07 2.03e+05 4.37e+05 1.27e+01
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.245039e+02
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.519202e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.075853e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:17 2026] Processing results ready
+[Tue Dec 29 11:24:17 2026]  output:Ave Values = 0.215866 0.001258 -0.001186 38251.672435 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:17 2026]  output:132 3.72e+07 1.89e+05 3.78e+05 1.71e+01
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.446877e+02
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 4.854163e-01
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 1.339115e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:17 2026] Processing results ready
+[Tue Dec 29 11:24:17 2026]  output:Ave Values = 0.215287 0.001148 -0.001461 5741.837422 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:17 2026]  output:133 2.22e+07 1.31e+05 2.75e+05 7.81e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.259513e+02
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.565948e-01
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.005487e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:17 2026] Processing results ready
+[Tue Dec 29 11:24:17 2026]  output:Ave Values = 0.216239 0.001177 -0.000988 211.499896 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:17 2026]  output:134 1.99e+07 1.15e+05 2.20e+05 6.18e+00
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 9.766332e+01
+[Tue Dec 29 11:24:17 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:17 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.981703e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.627973e+00
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:18 2026] Processing results ready
+[Tue Dec 29 11:24:18 2026]  output:Ave Values = 0.229495 0.001122 -0.000439 8276.055103 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:18 2026]  output:135 1.63e+07 9.62e+04 1.77e+05 3.66e+01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.855025e+01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.908684e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 9.391474e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:18 2026] Processing results ready
+[Tue Dec 29 11:24:18 2026]  output:Ave Values = 0.216034 0.001086 -0.000582 -37432.675436 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:18 2026]  output:136 1.13e+07 7.48e+04 1.64e+05 6.08e+00
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.298621e+01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.888698e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 7.585690e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:18 2026] Processing results ready
+[Tue Dec 29 11:24:18 2026]  output:Ave Values = 0.217165 0.001086 0.000066 -18808.120292 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:18 2026]  output:137 1.13e+07 6.66e+04 1.45e+05 4.75e+00
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 4.544131e+01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 5.170418e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.249936e-01
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:18 2026] Processing results ready
+[Tue Dec 29 11:24:18 2026]  output:Ave Values = 0.216488 0.003057 -0.014549 -1417489.508377 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:18 2026]  output:138 9.22e+06 5.67e+04 1.10e+05 6.76e+00
+[Tue Dec 29 11:24:18 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:18 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.774271e+02
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 6.346583e-01
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.691519e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:19 2026] Processing results ready
+[Tue Dec 29 11:24:19 2026]  output:Ave Values = 0.223374 0.001406 -0.001882 -810265.768961 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:19 2026]  output:139 4.59e+07 1.22e+05 5.70e+05 3.74e+01
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.212546e+02
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 7 Residual = 1.568083e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.936965e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:19 2026] Processing results ready
+[Tue Dec 29 11:24:19 2026]  output:Ave Values = 0.216086 0.001321 -0.000302 -494618.932051 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:19 2026]  output:140 3.93e+07 1.67e+05 7.06e+05 1.81e+01
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.487914e+02
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.026415e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.668743e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:19 2026] Processing results ready
+[Tue Dec 29 11:24:19 2026]  output:Ave Values = 0.213123 0.001330 0.000321 -325352.552504 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:19 2026]  output:141 3.53e+07 1.70e+05 7.82e+05 9.31e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.650579e+02
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.126668e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:19 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 2.763719e+00
+[Tue Dec 29 11:24:19 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:19 2026] Processing results ready
+[Tue Dec 29 11:24:20 2026]  output:Ave Values = 0.212050 0.001269 0.000615 -226546.938328 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:20 2026]  output:142 2.60e+07 1.42e+05 6.15e+05 6.37e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 1.045114e+02
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.069475e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.915148e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:20 2026] Processing results ready
+[Tue Dec 29 11:24:20 2026]  output:Ave Values = 0.212001 0.001150 0.000809 -162699.132850 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:20 2026]  output:143 1.84e+07 1.11e+05 4.45e+05 6.15e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.529486e+01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.904134e-01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 1.257011e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:20 2026] Processing results ready
+[Tue Dec 29 11:24:20 2026]  output:Ave Values = 0.212313 0.001063 0.000991 -117449.581370 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:20 2026]  output:144 1.30e+07 8.60e+04 3.19e+05 4.96e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.156766e+01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.255027e-01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 8.882689e-01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:20 2026] Processing results ready
+[Tue Dec 29 11:24:20 2026]  output:Ave Values = 0.213184 0.000974 0.001200 -90968.118559 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:20 2026]  output:145 9.40e+06 6.78e+04 2.35e+05 4.08e+00
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 6.562726e+01
+[Tue Dec 29 11:24:20 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:20 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.980282e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.725786e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:21 2026] Processing results ready
+[Tue Dec 29 11:24:21 2026]  output:Ave Values = 0.213067 0.000910 -0.000965 -147263.591871 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:21 2026]  output:146 8.66e+06 6.10e+04 1.96e+05 3.21e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 11 Residual = 4.269667e+01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 5.027935e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.094954e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:21 2026] Processing results ready
+[Tue Dec 29 11:24:21 2026]  output:Ave Values = 0.213929 0.000838 -0.000447 -107147.903486 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:21 2026]  output:147 7.34e+06 5.29e+04 1.80e+05 4.05e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.246864e+01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 3.680091e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.868631e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:21 2026] Processing results ready
+[Tue Dec 29 11:24:21 2026]  output:Ave Values = 0.213614 0.000743 0.000962 -76774.037120 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:21 2026]  output:148 5.23e+06 4.00e+04 1.23e+05 3.41e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.454866e+01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.296876e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 6.062342e-01
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:21 2026] Processing results ready
+[Tue Dec 29 11:24:21 2026]  output:Ave Values = 0.214550 0.000687 0.001756 -57885.425237 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:21 2026]  output:149 4.89e+06 3.70e+04 1.10e+05 2.58e+00
+[Tue Dec 29 11:24:21 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:21 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.584199e+01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 3.053198e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.867203e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:22 2026] Processing results ready
+[Tue Dec 29 11:24:22 2026]  output:Ave Values = 0.214984 0.000614 0.002051 -43969.458484 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:22 2026]  output:150 4.21e+06 3.28e+04 9.60e+04 1.00e+01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.987681e+01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.478890e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.777612e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:22 2026] Processing results ready
+[Tue Dec 29 11:24:22 2026]  output:Ave Values = 0.214578 0.000570 0.002437 -34284.682973 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:22 2026]  output:151 3.39e+06 2.89e+04 8.37e+04 2.36e+00
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 9 Residual = 1.847880e+01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.854452e-02
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.672037e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:22 2026] Processing results ready
+[Tue Dec 29 11:24:22 2026]  output:Ave Values = 0.214891 0.000665 0.002062 -34342.045853 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:22 2026]  output:152 3.19e+06 2.59e+04 7.54e+04 1.99e+00
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.496679e+01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 1.538566e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:22 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.533032e-01
+[Tue Dec 29 11:24:22 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:22 2026] Processing results ready
+[Tue Dec 29 11:24:23 2026]  output:Ave Values = 0.214232 0.000671 0.001471 -29606.468604 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:23 2026]  output:153 2.78e+06 2.22e+04 6.27e+04 1.63e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.253684e+01
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.480725e-01
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.448110e-01
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:23 2026] Processing results ready
+[Tue Dec 29 11:24:23 2026]  output:Ave Values = 0.216141 -0.000151 -0.024363 -1810566.236588 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:23 2026]  output:154 2.41e+06 1.93e+04 5.45e+04 2.64e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.688596e+02
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.079302e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 5.405498e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:23 2026] Processing results ready
+[Tue Dec 29 11:24:23 2026]  output:Ave Values = 0.229284 0.000810 -0.000327 -1061949.146087 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:23 2026]  output:155 1.37e+08 2.49e+05 1.26e+06 1.12e+02
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 8.173796e+02
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 3.318279e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.165309e+01
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:23 2026] Processing results ready
+[Tue Dec 29 11:24:23 2026]  output:Ave Values = 0.218883 0.001437 0.001638 -679267.594499 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:23 2026]  output:156 1.30e+08 4.02e+05 1.26e+06 4.28e+01
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 7.715032e+02
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.705616e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:23 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 11 Residual = 5.545819e+00
+[Tue Dec 29 11:24:23 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:24 2026] Processing results ready
+[Tue Dec 29 11:24:24 2026]  output:Ave Values = 0.216746 0.001877 0.002428 -466378.636862 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:24 2026]  output:157 1.13e+08 4.33e+05 1.46e+06 2.15e+01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.009000 Iterations = 10 Residual = 5.001351e+02
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.969220e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.119935e+01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:24 2026] Processing results ready
+[Tue Dec 29 11:24:24 2026]  output:Ave Values = 0.216021 0.002056 0.003185 -323343.915701 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:24 2026]  output:158 8.07e+07 3.58e+05 1.16e+06 1.49e+01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.958028e+02
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.450547e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 8.099246e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:24 2026] Processing results ready
+[Tue Dec 29 11:24:24 2026]  output:Ave Values = 0.217736 0.002036 0.003133 -242367.912423 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:24 2026]  output:159 5.66e+07 2.70e+05 8.61e+05 1.34e+01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.612022e+02
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.942516e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.641896e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:24 2026] Processing results ready
+[Tue Dec 29 11:24:24 2026]  output:Ave Values = 0.216372 0.001903 0.003317 -184714.843379 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:24 2026]  output:160 4.00e+07 2.04e+05 6.35e+05 1.18e+01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.168089e+02
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 9.326357e-01
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:24 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.121471e+00
+[Tue Dec 29 11:24:24 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:25 2026] Processing results ready
+[Tue Dec 29 11:24:25 2026]  output:Ave Values = 0.216702 0.001697 0.002303 -160828.862521 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:25 2026]  output:161 2.83e+07 1.72e+05 4.74e+05 1.03e+01
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.954355e+02
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.293913e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 2.625358e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:25 2026] Processing results ready
+[Tue Dec 29 11:24:25 2026]  output:Ave Values = 0.217632 0.001520 0.002816 -121535.465054 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:25 2026]  output:162 2.05e+07 1.44e+05 3.54e+05 9.09e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.234524e+02
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.049525e-01
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.734895e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:25 2026] Processing results ready
+[Tue Dec 29 11:24:25 2026]  output:Ave Values = 0.217820 0.001359 0.002353 -102999.721950 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:25 2026]  output:163 1.90e+07 1.36e+05 3.00e+05 6.20e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 7.563265e+01
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.039378e-01
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.154611e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:25 2026] Processing results ready
+[Tue Dec 29 11:24:25 2026]  output:Ave Values = 0.217747 0.001284 0.002707 -84670.441326 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:25 2026]  output:164 1.61e+07 1.18e+05 2.53e+05 5.43e+00
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.211362e+02
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.196536e-01
+[Tue Dec 29 11:24:25 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:25 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.138620e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:26 2026] Processing results ready
+[Tue Dec 29 11:24:26 2026]  output:Ave Values = 0.218310 0.001121 0.002695 -73421.986325 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:26 2026]  output:165 1.37e+07 1.05e+05 2.15e+05 4.68e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 8.361403e+01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 3.895541e-01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.608937e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:26 2026] Processing results ready
+[Tue Dec 29 11:24:26 2026]  output:Ave Values = 0.219089 0.000869 0.002237 -69618.437189 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:26 2026]  output:166 1.18e+07 9.22e+04 1.85e+05 3.60e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.420117e+01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.642939e-01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.152856e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:26 2026] Processing results ready
+[Tue Dec 29 11:24:26 2026]  output:Ave Values = 0.219469 0.000783 0.002475 -58587.598501 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:26 2026]  output:167 1.01e+07 7.92e+04 1.57e+05 3.58e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 9 Residual = 3.378557e+01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.479612e-01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 9.455660e-01
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:26 2026] Processing results ready
+[Tue Dec 29 11:24:26 2026]  output:Ave Values = 0.219033 0.000703 0.002376 -54498.724500 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:26 2026]  output:168 8.77e+06 6.84e+04 1.36e+05 2.70e+00
+[Tue Dec 29 11:24:26 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:26 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.931213e+01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 5.602243e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 6.753322e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:27 2026] Processing results ready
+[Tue Dec 29 11:24:27 2026]  output:Ave Values = 0.220681 0.000684 0.002603 -47053.363368 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:27 2026]  output:169 7.96e+06 6.68e+04 1.13e+05 4.13e+00
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.715317e+01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 4.148393e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.651535e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:27 2026] Processing results ready
+[Tue Dec 29 11:24:27 2026]  output:Ave Values = 0.219722 0.000660 0.002630 -42962.961452 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:27 2026]  output:170 6.97e+06 5.20e+04 1.02e+05 2.56e+00
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.872515e+01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 3.128128e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.116195e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:27 2026] Processing results ready
+[Tue Dec 29 11:24:27 2026]  output:Ave Values = 0.219216 0.000654 0.003073 -31848.574273 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:27 2026]  output:171 6.12e+06 4.69e+04 9.06e+04 2.20e+00
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 5.143483e+01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.503133e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:27 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.782264e-01
+[Tue Dec 29 11:24:27 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:28 2026] Processing results ready
+[Tue Dec 29 11:24:28 2026]  output:Ave Values = 0.217840 0.000651 0.002698 -29508.379859 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:28 2026]  output:172 5.38e+06 3.64e+04 8.00e+04 2.32e+00
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 4.440965e+01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.122775e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.987406e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:28 2026] Processing results ready
+[Tue Dec 29 11:24:28 2026]  output:Ave Values = 0.218291 0.000490 0.002094 -32817.583185 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:28 2026]  output:173 4.76e+06 2.89e+04 7.15e+04 1.78e+00
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.699788e+01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.299633e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 5.310621e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:28 2026] Processing results ready
+[Tue Dec 29 11:24:28 2026]  output:Ave Values = 0.218505 0.000326 0.001686 -28759.186280 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:28 2026]  output:174 4.13e+06 2.59e+04 6.53e+04 2.41e+00
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.481437e+01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.485758e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 9 Residual = 5.290058e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:28 2026] Processing results ready
+[Tue Dec 29 11:24:28 2026]  output:Ave Values = 0.218132 0.000275 0.001045 -30328.682346 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:28 2026]  output:175 3.76e+06 2.24e+04 5.90e+04 1.62e+00
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.041218e+01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.573197e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:28 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.823259e-01
+[Tue Dec 29 11:24:28 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:29 2026] Processing results ready
+[Tue Dec 29 11:24:29 2026]  output:Ave Values = 0.217995 0.000277 0.001034 -28455.617829 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:29 2026]  output:176 3.28e+06 2.08e+04 5.26e+04 1.59e+00
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 2.125203e+01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.193837e-01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.311291e-01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:29 2026] Processing results ready
+[Tue Dec 29 11:24:29 2026]  output:Ave Values = 0.217049 0.000343 0.001200 -25719.115699 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:29 2026]  output:177 2.91e+06 1.80e+04 4.67e+04 1.67e+00
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 2.416699e+01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 8 Residual = 1.195756e-01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 4.010501e-01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:29 2026] Processing results ready
+[Tue Dec 29 11:24:29 2026]  output:Ave Values = 0.218592 0.000812 0.011476 792592.998278 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:29 2026]  output:178 2.60e+06 1.48e+04 4.23e+04 2.22e+00
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 3.965767e+02
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.417590e-01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 3.207862e+00
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:29 2026] Processing results ready
+[Tue Dec 29 11:24:29 2026]  output:Ave Values = 0.225724 0.000932 0.004814 435323.318863 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:29 2026]  output:179 6.04e+07 3.70e+04 7.93e+05 5.70e+01
+[Tue Dec 29 11:24:29 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:29 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 4.089767e+02
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.073446e-01
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.519335e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:30 2026] Processing results ready
+[Tue Dec 29 11:24:30 2026]  output:Ave Values = 0.222413 0.000767 0.003792 255867.809880 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:30 2026]  output:180 4.29e+07 7.82e+04 6.08e+05 2.50e+01
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.073806e+02
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 4.152076e-01
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.464380e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:30 2026] Processing results ready
+[Tue Dec 29 11:24:30 2026]  output:Ave Values = 0.221208 0.000690 0.006419 321265.512232 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:30 2026]  output:181 3.13e+07 7.28e+04 5.35e+05 1.32e+01
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.266747e+02
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.522117e-01
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.531544e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:30 2026] Processing results ready
+[Tue Dec 29 11:24:30 2026]  output:Ave Values = 0.220591 0.007853 0.019081 1574428.438714 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:30 2026]  output:182 2.60e+07 5.81e+04 4.68e+05 9.77e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 9.212577e+02
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.252588e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:30 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 6.801092e+00
+[Tue Dec 29 11:24:30 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:30 2026] Processing results ready
+[Tue Dec 29 11:24:31 2026]  output:Ave Values = 0.220358 0.000778 0.005219 919061.337654 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:31 2026]  output:183 1.46e+08 6.44e+05 1.15e+06 1.62e+02
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 5.725966e+02
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 3.176334e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 6.730052e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:31 2026] Processing results ready
+[Tue Dec 29 11:24:31 2026]  output:Ave Values = 0.208974 0.000653 0.003807 581957.896836 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:31 2026]  output:184 1.46e+08 6.11e+05 1.21e+06 5.63e+01
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 5.275068e+02
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 2.780900e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 8.901536e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:31 2026] Processing results ready
+[Tue Dec 29 11:24:31 2026]  output:Ave Values = 0.207967 0.000493 0.003085 395376.122641 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:31 2026]  output:185 1.28e+08 5.52e+05 1.31e+06 2.79e+01
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.004000 Iterations = 10 Residual = 7.956550e+02
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.485620e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 7.055684e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:31 2026] Processing results ready
+[Tue Dec 29 11:24:31 2026]  output:Ave Values = 0.209907 0.000398 0.002569 281878.943788 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:31 2026]  output:186 9.12e+07 4.21e+05 1.03e+06 2.16e+01
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.459578e+02
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.461776e+00
+[Tue Dec 29 11:24:31 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:31 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 5.331790e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:32 2026] Processing results ready
+[Tue Dec 29 11:24:32 2026]  output:Ave Values = 0.209517 0.000318 0.002157 208851.623369 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:32 2026]  output:187 6.37e+07 3.07e+05 7.64e+05 1.57e+01
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 3.247392e+02
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 9 Residual = 1.707373e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 3.387188e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:32 2026] Processing results ready
+[Tue Dec 29 11:24:32 2026]  output:Ave Values = 0.210418 0.000306 0.001837 158523.455429 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:32 2026]  output:188 4.47e+07 2.22e+05 5.52e+05 1.51e+01
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 2.028411e+02
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 1.131301e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 11 Residual = 2.155728e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:32 2026] Processing results ready
+[Tue Dec 29 11:24:32 2026]  output:Ave Values = 0.211655 0.000346 0.001646 122633.545072 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:32 2026]  output:189 3.18e+07 1.64e+05 4.03e+05 1.26e+01
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.227969e+02
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 7.259077e-01
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.182909e+00
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:32 2026] Processing results ready
+[Tue Dec 29 11:24:32 2026]  output:Ave Values = 0.212869 0.000398 0.001225 87471.263625 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:32 2026]  output:190 2.30e+07 1.25e+05 2.96e+05 1.14e+01
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.163683e+02
+[Tue Dec 29 11:24:32 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:32 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 6.852805e-01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.638828e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:33 2026] Processing results ready
+[Tue Dec 29 11:24:33 2026]  output:Ave Values = 0.213687 0.000450 0.001193 75877.430187 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:33 2026]  output:191 2.10e+07 1.16e+05 2.48e+05 8.29e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 6.141219e+01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 8 Residual = 7.661347e-01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.665543e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:33 2026] Processing results ready
+[Tue Dec 29 11:24:33 2026]  output:Ave Values = 0.214271 0.000453 0.001114 62595.141723 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:33 2026]  output:192 1.42e+07 8.58e+04 1.93e+05 7.64e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.009000 Iterations = 10 Residual = 5.497097e+01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.006000 Iterations = 9 Residual = 3.176237e-01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.122082e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:33 2026] Processing results ready
+[Tue Dec 29 11:24:33 2026]  output:Ave Values = 0.215144 -0.000124 -0.011275 -519258.102046 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:33 2026]  output:193 1.32e+07 7.92e+04 1.70e+05 5.90e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 1.553848e+02
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 5.557113e-01
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:33 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 2.678064e+00
+[Tue Dec 29 11:24:33 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:33 2026] Processing results ready
+[Tue Dec 29 11:24:34 2026]  output:Ave Values = 0.217837 0.000240 -0.001402 -287198.573142 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:34 2026]  output:194 2.14e+07 1.29e+05 5.84e+05 2.83e+01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.387003e+02
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 5.069396e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 1.382863e+00
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:34 2026] Processing results ready
+[Tue Dec 29 11:24:34 2026]  output:Ave Values = 0.213465 0.000507 0.000557 -172805.012108 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:34 2026]  output:195 1.98e+07 7.57e+04 1.96e+05 1.16e+01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.276867e+02
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.727777e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 1.209736e+00
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:34 2026] Processing results ready
+[Tue Dec 29 11:24:34 2026]  output:Ave Values = 0.212504 0.000596 0.001144 -110940.030692 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:34 2026]  output:196 1.73e+07 7.30e+04 2.67e+05 6.52e+00
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 10 Residual = 8.209243e+01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.001000 Iterations = 9 Residual = 5.445320e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 11 Residual = 9.521838e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:34 2026] Processing results ready
+[Tue Dec 29 11:24:34 2026]  output:Ave Values = 0.213547 0.000847 0.001576 -73743.227440 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:34 2026]  output:197 1.30e+07 6.56e+04 2.34e+05 5.20e+00
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 5.703769e+01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 4.222212e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:34 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 11 Residual = 8.411291e-01
+[Tue Dec 29 11:24:34 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:35 2026] Processing results ready
+[Tue Dec 29 11:24:35 2026]  output:Ave Values = 0.214071 0.000777 0.002038 -52521.397844 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:35 2026]  output:198 1.19e+07 6.00e+04 2.09e+05 3.78e+00
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.005000 Iterations = 10 Residual = 3.682421e+01
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 3.240219e-01
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.511914e+00
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:35 2026] Processing results ready
+[Tue Dec 29 11:24:35 2026]  output:Ave Values = 0.215061 0.000810 0.001916 -38573.034310 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:35 2026]  output:199 8.35e+06 4.95e+04 1.63e+05 4.70e+00
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 1
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.003000 Iterations = 9 Residual = 5.410607e+01
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 2
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 9 Residual = 2.095219e-01
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 3
+[Tue Dec 29 11:24:35 2026]  output:Iteration Solve time: CPU time = 0.002000 Iterations = 10 Residual = 1.199733e+00
+[Tue Dec 29 11:24:35 2026]  output:solving kPhi 4
+[Tue Dec 29 11:24:35 2026] Processing results ready
+[Tue Dec 29 11:24:35 2026] Processing solver exited
+[Tue Dec 29 11:24:35 2026]  output:Ave Values = 0.216581 0.000808 0.002063 -28691.938923 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:35 2026]  output:200 7.02e+06 4.51e+04 1.41e+05 3.55e+00
+[Tue Dec 29 11:24:35 2026]  output:Ave Values = 0.214859 0.000823 0.002031 -28691.938923 0.000000 0.000000 0.000000 0.000000
+[Tue Dec 29 11:24:35 2026]  output:solver has finished exit code=0
+[Tue Dec 29 11:24:35 2026]  output:C:\Program Files\Autodesk\CFD 2027>set E=0
+[Tue Dec 29 11:24:35 2026]  output:C:\Program Files\Autodesk\CFD 2027>exit 0
+[Tue Dec 29 11:24:35 2026] Job finished with exit code = 0
+[Tue Dec 29 11:24:35 2026] Task finished in 54.57 sec
+[Tue Dec 29 11:24:35 2026] Starting task: Stop Notifications
+[Tue Dec 29 11:24:35 2026] Stopping mail server
+[Tue Dec 29 11:24:35 2026] Mail server has stopped
+[Tue Dec 29 11:24:35 2026] Stopping mail server thread
+[Tue Dec 29 11:24:35 2026] Mail server thread has stopped
+[Tue Dec 29 11:24:35 2026] Task finished in 0.00 sec
+[Tue Dec 29 11:24:35 2026] Starting task: Stop Messaging
+[Tue Dec 29 11:24:35 2026] Stopping messaging
+[Tue Dec 29 11:24:35 2026] Task finished in 0.00 sec
+[Tue Dec 29 11:24:35 2026] Finished processing tasks in 54.57 sec
