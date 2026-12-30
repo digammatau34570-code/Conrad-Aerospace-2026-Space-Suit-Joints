@@ -40,7 +40,7 @@
     <setting_type>8</setting_type>
     <assigned_material>
      <id>0</id>
-     <database>My Materials</database>
+     <database></database>
      <part_count>0</part_count>
      <is_referenced>false</is_referenced>
      <material type="fluid">
@@ -215,7 +215,7 @@
     <setting_type>8</setting_type>
     <assigned_material>
      <id>0</id>
-     <database>My Materials</database>
+     <database></database>
      <part_count>0</part_count>
      <is_referenced>false</is_referenced>
      <material type="fluid">
